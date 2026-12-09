@@ -1,0 +1,2405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUXORA — Excellence in Every Detail</title>
+  <meta name="description" content="LUXORA corporate advisory, architectural design, digital transformation, and bespoke executive services." />
+  <meta property="og:title" content="LUXORA — Excellence in Every Detail" />
+  <meta property="og:description" content="Redefining Excellence Through Exceptional Business Solutions." />
+  <meta property="og:type" content="website" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Editorial Serif & Modern Sans Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --lx-ivory: #F7F4ED;
+      --lx-cream: #EDE7DC;
+      --lx-white: #FFFFFF;
+      --lx-charcoal: #222222;
+      --lx-black: #111111;
+      --lx-gold: #C6A76B;
+      --lx-grey: #88847D;
+      --lx-border: #DED8CC;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--lx-ivory);
+      color: var(--lx-charcoal);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-weight: 400;
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    .lx-surface {
+      background-color: var(--lx-white);
+      border: 1px solid var(--lx-border);
+    }
+
+    .lx-cream-box {
+      background-color: var(--lx-cream);
+      border: 1px solid var(--lx-border);
+    }
+
+    .lx-hairline {
+      border-color: var(--lx-border);
+    }
+
+    .lx-gold-text {
+      color: var(--lx-gold);
+    }
+
+    .lx-gold-border {
+      border-color: var(--lx-gold);
+    }
+
+    .lx-btn-dark {
+      background-color: var(--lx-black);
+      color: var(--lx-white);
+      border: 1px solid var(--lx-black);
+      transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.2s ease;
+    }
+
+    .lx-btn-dark:hover {
+      background-color: var(--lx-gold);
+      border-color: var(--lx-gold);
+      color: var(--lx-black);
+    }
+
+    .lx-btn-outline {
+      background-color: transparent;
+      color: var(--lx-charcoal);
+      border: 1px solid var(--lx-border);
+      transition: border-color 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .lx-btn-outline:hover {
+      border-color: var(--lx-gold);
+      color: var(--lx-black);
+      background-color: rgba(198, 167, 107, 0.08);
+    }
+
+    .lx-img-zoom {
+      transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .group:hover .lx-img-zoom {
+      transform: scale(1.04);
+    }
+
+    .lx-nav-link {
+      position: relative;
+    }
+
+    .lx-nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0%;
+      height: 1px;
+      background-color: var(--lx-gold);
+      transition: width 0.28s ease;
+    }
+
+    .lx-nav-link:hover::after,
+    .lx-nav-link.active::after {
+      width: 100%;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-[#C6A76B]/25 selection:text-[#111111]">
+
+  <!-- ===================================================================== -->
+  <!-- STICKY LUXURY HEADER                                                  -->
+  <!-- ===================================================================== -->
+  <header id="siteHeader" class="sticky top-0 z-40 bg-[#F7F4ED]/92 backdrop-blur-md border-b lx-hairline">
+    <div class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 h-20 flex items-center justify-between gap-4">
+      <!-- Brand Crest & Wordmark -->
+      <button onclick="navigate('home')" class="flex items-center gap-3 text-left group shrink-0">
+        <svg width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true" class="shrink-0">
+          <rect x="1.5" y="1.5" width="33" height="33" stroke="#C6A76B" stroke-width="1" />
+          <path d="M18 7L27 18L18 29L9 18L18 7Z" stroke="#111111" stroke-width="1" />
+          <path d="M14 12V24H23" stroke="#C6A76B" stroke-width="1.35" stroke-linecap="square" />
+        </svg>
+        <div>
+          <span class="font-editorial text-2xl sm:text-[26px] tracking-[0.22em] font-semibold text-[#111111] block leading-none">
+            LUXORA
+          </span>
+          <span class="text-[9px] tracking-[0.24em] uppercase text-[#88847D] block mt-1">
+            Excellence in Every Detail
+          </span>
+        </div>
+      </button>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary Navigation" class="hidden xl:flex items-center gap-7 text-xs tracking-[0.12em] uppercase font-medium text-[#222222]">
+        <button data-nav="home" onclick="navigate('home')" class="lx-nav-link py-1" data-i18n="nav_home">Home</button>
+        <button data-nav="about" onclick="navigate('about')" class="lx-nav-link py-1" data-i18n="nav_about">About</button>
+        <button data-nav="services" onclick="navigate('services')" class="lx-nav-link py-1" data-i18n="nav_services">Services</button>
+        <button data-nav="portfolio" onclick="navigate('portfolio')" class="lx-nav-link py-1" data-i18n="nav_portfolio">Portfolio</button>
+        <button data-nav="pricing" onclick="navigate('pricing')" class="lx-nav-link py-1" data-i18n="nav_pricing">Pricing</button>
+        <button data-nav="blog" onclick="navigate('blog')" class="lx-nav-link py-1" data-i18n="nav_blog">Blog</button>
+        <button data-nav="booking" onclick="navigate('booking')" class="lx-nav-link py-1" data-i18n="nav_contact">Contact</button>
+      </nav>
+
+      <!-- Right Actions: Language, Account/Admin, Consultation CTA -->
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+        <!-- Language Selector -->
+        <div class="hidden sm:flex items-center border lx-hairline bg-[#FFFFFF] px-2 py-1 text-[11px] font-medium tracking-wider">
+          <button onclick="setLanguage('EN')" data-lang="EN" class="lang-btn px-1.5 py-0.5 text-[#111111] font-semibold">EN</button>
+          <span class="text-[#DED8CC]">|</span>
+          <button onclick="setLanguage('FR')" data-lang="FR" class="lang-btn px-1.5 py-0.5 text-[#88847D]">FR</button>
+          <span class="text-[#DED8CC]">|</span>
+          <button onclick="setLanguage('DE')" data-lang="DE" class="lang-btn px-1.5 py-0.5 text-[#88847D]">DE</button>
+          <span class="text-[#DED8CC]">|</span>
+          <button onclick="setLanguage('UZ')" data-lang="UZ" class="lang-btn px-1.5 py-0.5 text-[#88847D]">UZ</button>
+        </div>
+
+        <!-- Client Portal / Admin Trigger -->
+        <button onclick="openAccountModal()" class="lx-btn-outline px-3 py-2 text-[11px] tracking-[0.1em] uppercase font-medium flex items-center gap-1.5">
+          <i data-lucide="user" class="w-3.5 h-3.5 text-[#C6A76B]"></i>
+          <span id="headerAccountLabel" class="hidden md:inline">Client Portal</span>
+        </button>
+
+        <button onclick="navigate('admin')" class="hidden md:flex lx-btn-outline px-3 py-2 text-[11px] tracking-[0.1em] uppercase font-medium items-center gap-1.5">
+          <i data-lucide="shield" class="w-3.5 h-3.5 text-[#C6A76B]"></i>
+          <span>Admin</span>
+        </button>
+
+        <!-- Get Consultation CTA -->
+        <button onclick="navigate('booking')" class="lx-btn-dark px-4 py-2.5 text-[11px] tracking-[0.12em] uppercase font-medium flex items-center gap-1.5">
+          <span data-i18n="cta_consultation">Get Consultation</span>
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button onclick="toggleMobileDrawer(true)" aria-label="Open Navigation Menu" class="xl:hidden p-2 border lx-hairline bg-[#FFFFFF] text-[#111111]">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- MOBILE NAVIGATION DRAWER                                              -->
+  <!-- ===================================================================== -->
+  <div id="mobileDrawerBackdrop" onclick="toggleMobileDrawer(false)" class="fixed inset-0 bg-black/50 z-50 hidden"></div>
+  <aside id="mobileDrawer" class="fixed top-0 right-0 h-full w-80 max-w-[88vw] bg-[#F7F4ED] border-l lx-hairline z-50 p-6 flex flex-col justify-between translate-x-full transition-transform duration-300">
+    <div>
+      <div class="flex items-center justify-between pb-5 border-b lx-hairline">
+        <span class="font-editorial text-2xl tracking-[0.2em] font-semibold">LUXORA</span>
+        <button onclick="toggleMobileDrawer(false)" class="p-1.5 border lx-hairline bg-[#FFFFFF]">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div class="mt-6 flex flex-col gap-3.5 text-sm tracking-[0.1em] uppercase font-medium">
+        <button onclick="navigate('home'); toggleMobileDrawer(false);" class="text-left py-1.5 border-b lx-hairline">Home</button>
+        <button onclick="navigate('about'); toggleMobileDrawer(false);" class="text-left py-1.5 border-b lx-hairline">About</button>
+        <button onclick="navigate('services'); toggleMobileDrawer(false);" class="text-left py-1.5 border-b lx-hairline">Services</button>
+        <button onclick="navigate('portfolio'); toggleMobileDrawer(false);" class="text-left py-1.5 border-b lx-hairline">Portfolio</button>
+        <button onclick="navigate('pricing'); toggleMobileDrawer(false);" class="text-left py-1.5 border-b lx-hairline">Pricing</button>
+        <button onclick="navigate('blog'); toggleMobileDrawer(false);" class="text-left py-1.5 border-b lx-hairline">Blog</button>
+        <button onclick="navigate('booking'); toggleMobileDrawer(false);" class="text-left py-1.5 border-b lx-hairline">Contact & Booking</button>
+        <button onclick="openAccountModal(); toggleMobileDrawer(false);" class="text-left py-1.5 border-b lx-hairline text-[#C6A76B]">Customer Account</button>
+        <button onclick="navigate('admin'); toggleMobileDrawer(false);" class="text-left py-1.5 text-[#88847D]">Admin Dashboard</button>
+      </div>
+    </div>
+    <div class="pt-4 border-t lx-hairline space-y-3">
+      <div class="flex items-center justify-between text-xs">
+        <span class="text-[#88847D] uppercase tracking-wider">Language</span>
+        <div class="flex gap-1.5">
+          <button onclick="setLanguage('EN')" class="px-2 py-1 border lx-hairline bg-[#FFFFFF]">EN</button>
+          <button onclick="setLanguage('FR')" class="px-2 py-1 border lx-hairline bg-[#FFFFFF]">FR</button>
+          <button onclick="setLanguage('DE')" class="px-2 py-1 border lx-hairline bg-[#FFFFFF]">DE</button>
+          <button onclick="setLanguage('UZ')" class="px-2 py-1 border lx-hairline bg-[#FFFFFF]">UZ</button>
+        </div>
+      </div>
+      <button onclick="navigate('booking'); toggleMobileDrawer(false);" class="lx-btn-dark w-full py-3 text-xs tracking-[0.14em] uppercase font-medium">
+        Book a Consultation
+      </button>
+    </div>
+  </aside>
+
+  <!-- ===================================================================== -->
+  <!-- DYNAMIC VIEW ROOT                                                     -->
+  <!-- ===================================================================== -->
+  <main id="viewContainer" class="flex-1"></main>
+
+  <!-- ===================================================================== -->
+  <!-- MINIMAL LUXURY FOOTER                                                 -->
+  <!-- ===================================================================== -->
+  <footer class="bg-[#111111] text-[#F7F4ED] border-t border-[#2A2A2A] mt-24">
+    <div class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-20">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-14 border-b border-[#262626]">
+        <div class="lg:col-span-5 space-y-4">
+          <div class="flex items-center gap-3">
+            <svg width="30" height="30" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <rect x="1.5" y="1.5" width="33" height="33" stroke="#C6A76B" stroke-width="1" />
+              <path d="M14 12V24H23" stroke="#C6A76B" stroke-width="1.35" />
+            </svg>
+            <span class="font-editorial text-2xl tracking-[0.22em] font-semibold text-[#FFFFFF]">LUXORA</span>
+          </div>
+          <p class="font-editorial italic text-lg text-[#C6A76B]">"Excellence in Every Detail."</p>
+          <p class="text-xs text-[#A8A39A] max-w-md leading-relaxed">
+            International corporate advisory, architectural design, and digital transformation practice crafted for discerning organizations and executive leadership.
+          </p>
+          <p class="text-[11px] text-[#7A766E]">
+            Note: Demonstration metrics, case studies, and sample client notes on this site are provided for interactive preview.
+          </p>
+        </div>
+
+        <div class="lg:col-span-2 space-y-3 text-xs">
+          <p class="uppercase tracking-[0.18em] text-[#C6A76B] font-semibold text-[10px]">Practice</p>
+          <ul class="space-y-2.5 text-[#C8C3B8]">
+            <li><button onclick="navigate('about')" class="hover:text-[#C6A76B] transition">About LUXORA</button></li>
+            <li><button onclick="navigate('services')" class="hover:text-[#C6A76B] transition">Services Catalog</button></li>
+            <li><button onclick="navigate('portfolio')" class="hover:text-[#C6A76B] transition">Selected Portfolio</button></li>
+            <li><button onclick="navigate('pricing')" class="hover:text-[#C6A76B] transition">Advisory Tiers</button></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-2 space-y-3 text-xs">
+          <p class="uppercase tracking-[0.18em] text-[#C6A76B] font-semibold text-[10px]">Editorial & Portal</p>
+          <ul class="space-y-2.5 text-[#C8C3B8]">
+            <li><button onclick="navigate('blog')" class="hover:text-[#C6A76B] transition">Journal & Insights</button></li>
+            <li><button onclick="openAccountModal()" class="hover:text-[#C6A76B] transition">Customer Account</button></li>
+            <li><button onclick="navigate('admin')" class="hover:text-[#C6A76B] transition">Admin Console</button></li>
+            <li><button onclick="navigate('booking')" class="hover:text-[#C6A76B] transition">Private Booking</button></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3 space-y-3 text-xs">
+          <p class="uppercase tracking-[0.18em] text-[#C6A76B] font-semibold text-[10px]">Concierge Desk</p>
+          <p class="text-[#C8C3B8] leading-relaxed">
+            42 Avenue Montaigne, Suite 800<br />
+            concierge@luxora-advisory.example
+          </p>
+          <div class="pt-2 flex items-center gap-3 text-[#C8C3B8]">
+            <button onclick="showToast('LinkedIn', 'LUXORA Corporate Network')" aria-label="LinkedIn" class="p-2 border border-[#2A2A2A] hover:border-[#C6A76B] hover:text-[#C6A76B] transition">
+              <i data-lucide="linkedin" class="w-3.5 h-3.5"></i>
+            </button>
+            <button onclick="showToast('Instagram', 'LUXORA Architectural Journal')" aria-label="Instagram" class="p-2 border border-[#2A2A2A] hover:border-[#C6A76B] hover:text-[#C6A76B] transition">
+              <i data-lucide="instagram" class="w-3.5 h-3.5"></i>
+            </button>
+            <button onclick="showToast('Globe', 'Global Advisory Offices')" aria-label="Global Offices" class="p-2 border border-[#2A2A2A] hover:border-[#C6A76B] hover:text-[#C6A76B] transition">
+              <i data-lucide="globe" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-[#7A766E]">
+        <span>© <span id="footerYear">2026</span> LUXORA. All rights reserved.</span>
+        <span>Crafted with editorial precision & architectural restraint.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- CUSTOMER ACCOUNT MODAL (SIGN UP / LOGIN / RESET / VERIFY / HISTORY)   -->
+  <!-- ===================================================================== -->
+  <div id="accountModal" onclick="closeAccountModal()" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs hidden items-center justify-center p-4">
+    <div onclick="event.stopPropagation()" class="w-full max-w-2xl bg-[#F7F4ED] border lx-hairline shadow-2xl max-h-[90vh] overflow-y-auto">
+      <div class="px-6 py-5 bg-[#FFFFFF] border-b lx-hairline flex items-center justify-between">
+        <div>
+          <span class="text-[10px] uppercase tracking-[0.2em] text-[#C6A76B] font-semibold">LUXORA Client Portal</span>
+          <h3 id="accountModalTitle" class="font-editorial text-2xl font-semibold text-[#111111]">Account & Engagements</h3>
+        </div>
+        <button onclick="closeAccountModal()" class="p-2 border lx-hairline bg-[#F7F4ED]">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div id="accountModalContent" class="p-6"></div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- TOAST NOTIFICATION BANNER                                             -->
+  <!-- ===================================================================== -->
+  <div id="toastArea" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+
+  <!-- ===================================================================== -->
+  <!-- APPLICATION DATA, STATE & RENDERING ENGINE                            -->
+  <!-- ===================================================================== -->
+  <script>
+    // -----------------------------------------------------------------------
+    // 1. CURATED HIGH-RESOLUTION PHOTOGRAPHY (UNSPLASH)
+    // -----------------------------------------------------------------------
+    const PHOTOS = {
+      heroBoardroom: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1800&q=85',
+      introArchitecture: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=85',
+      executiveSuite: 'https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=1400&q=85',
+      privateLounge: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85',
+      minimalistGallery: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85',
+      strategyMeeting: 'https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1400&q=85',
+      digitalStudio: 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1400&q=85',
+      brandAtelier: 'https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1400&q=85',
+      modernFacade: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1400&q=85',
+      editorialDesk: 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1400&q=85',
+      techArchitecture: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1400&q=85',
+      conciergeSupport: 'https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=1400&q=85'
+    };
+
+    const TRANSLATIONS = {
+      EN: {
+        nav_home: 'Home',
+        nav_about: 'About',
+        nav_services: 'Services',
+        nav_portfolio: 'Portfolio',
+        nav_pricing: 'Pricing',
+        nav_blog: 'Blog',
+        nav_contact: 'Contact',
+        cta_consultation: 'Get Consultation'
+      },
+      FR: {
+        nav_home: 'Accueil',
+        nav_about: 'À Propos',
+        nav_services: 'Services',
+        nav_portfolio: 'Portfolio',
+        nav_pricing: 'Tarifs',
+        nav_blog: 'Journal',
+        nav_contact: 'Contact',
+        cta_consultation: 'Consultation'
+      },
+      DE: {
+        nav_home: 'Start',
+        nav_about: 'Über Uns',
+        nav_services: 'Leistungen',
+        nav_portfolio: 'Portfolio',
+        nav_pricing: 'Preise',
+        nav_blog: 'Magazin',
+        nav_contact: 'Kontakt',
+        cta_consultation: 'Beratung'
+      },
+      UZ: {
+        nav_home: 'Bosh sahifa',
+        nav_about: 'Biz haqimizda',
+        nav_services: 'Xizmatlar',
+        nav_portfolio: 'Portfolio',
+        nav_pricing: 'Tariflar',
+        nav_blog: 'Maqolalar',
+        nav_contact: 'Bog‘lanish',
+        cta_consultation: 'Maslahat olish'
+      }
+    };
+
+    const DEFAULT_STATE = {
+      view: 'home',
+      lang: 'EN',
+      selectedServiceId: 'srv-consulting',
+      selectedPortfolioId: 'prt-1',
+      selectedArticleId: 'art-1',
+      serviceCategoryFilter: 'All',
+      portfolioCategoryFilter: 'All',
+      blogCategoryFilter: 'All',
+
+      hero: {
+        eyebrow: 'LUXORA PRIVATE & CORPORATE PRACTICE',
+        headline: 'Redefining Excellence Through Exceptional Business Solutions.',
+        subtitle: 'Discover a new standard of professional services, thoughtful strategy, and exceptional execution.',
+        vision: 'To set a refined international benchmark where architectural clarity, strategic discipline, and enduring client trust converge.',
+        mission: 'We partner with leadership teams and enterprises to transform complex ambitions into resilient, high-performing realities.',
+        philosophy: 'True luxury resides in restraint, precision, and accountability—every deliverable is structured with enduring craft.',
+        finalCtaTitle: "Let's Create Something Exceptional.",
+        finalCtaText: 'Arrange a confidential advisory session or architectural briefing tailored to your next milestone.'
+      },
+
+      pricing: [
+        {
+          id: 'essential',
+          name: 'ESSENTIAL',
+          subtitle: 'Focused strategic foundation & core deliverables',
+          price: '$4,800',
+          unit: 'per engagement',
+          features: [
+            'Core advisory or design audit & roadmap',
+            'Standard delivery schedule & structured milestones',
+            'Executive summary deck & implementation brief',
+            'Email & scheduled review support'
+          ]
+        },
+        {
+          id: 'signature',
+          name: 'SIGNATURE',
+          subtitle: 'Comprehensive multi-phase execution & priority access',
+          price: '$11,500',
+          unit: 'per engagement',
+          featured: true,
+          features: [
+            'Advanced strategy, identity, or architectural deliverables',
+            'Priority communication & bi-weekly leadership reviews',
+            'Interactive prototypes, specifications & asset kits',
+            'Dedicated senior partner oversight'
+          ]
+        },
+        {
+          id: 'exclusive',
+          name: 'EXCLUSIVE',
+          subtitle: 'Bespoke enterprise partnership & continuous counsel',
+          price: '$24,000',
+          unit: 'retainer / quarter',
+          features: [
+            'Custom business & multi-market transformation solutions',
+            'Direct executive line & on-site / virtual briefings',
+            'Full source deliverables, governance & team enablement',
+            'Continuous priority support & quarterly board reviews'
+          ]
+        }
+      ],
+
+      services: [
+        {
+          id: 'srv-consulting',
+          category: 'Business Consulting',
+          title: 'Executive Business Consulting',
+          price: 'From $4,800',
+          timeline: '3–6 Weeks',
+          image: PHOTOS.strategyMeeting,
+          alt: 'Executive partners reviewing strategy documents in a sunlit boardroom',
+          featured: true,
+          summary: 'Structured diagnostic and operational consulting for leadership teams scaling complex organizations.',
+          benefits: ['Clear decision governance across departments', 'Elimination of operational bottlenecks', 'Actionable 90-day execution roadmap'],
+          features: ['Operating model assessment', 'Unit economics & margin review', 'Leadership alignment workshops'],
+          process: ['Discovery & Stakeholder Audit', 'Diagnostic & Opportunity Modeling', 'Roadmap & Governance Handover']
+        },
+        {
+          id: 'srv-strategy',
+          category: 'Corporate Strategy',
+          title: 'Corporate & Market Strategy',
+          price: 'From $6,400',
+          timeline: '4–8 Weeks',
+          image: PHOTOS.executiveSuite,
+          alt: 'Modern corporate boardroom prepared for strategic leadership session',
+          featured: true,
+          summary: 'Long-horizon positioning, market entry frameworks, and capital allocation clarity.',
+          benefits: ['Sharper competitive differentiation', 'Disciplined expansion into new regions', 'Board-ready strategic theses'],
+          features: ['Competitive landscape synthesis', 'Portfolio & growth prioritization', 'Risk & scenario planning'],
+          process: ['Market & Thesis Framing', 'Financial & Strategic Modeling', 'Executive Board Briefing']
+        },
+        {
+          id: 'srv-transformation',
+          category: 'Digital Transformation',
+          title: 'Enterprise Digital Transformation',
+          price: 'From $8,200',
+          timeline: '6–10 Weeks',
+          image: PHOTOS.digitalStudio,
+          alt: 'Collaborative workspace for enterprise digital transformation planning',
+          featured: false,
+          summary: 'Modernizing legacy workflows, customer journeys, and internal tooling without operational disruption.',
+          benefits: ['Faster cycle times across teams', 'Unified customer & partner touchpoints', 'Measurable workflow automation'],
+          features: ['Journey & workflow mapping', 'Platform & integration blueprint', 'Change management playbook'],
+          process: ['Current-State Process Mapping', 'Target Architecture Definition', 'Phased Rollout & Adoption']
+        },
+        {
+          id: 'srv-web',
+          category: 'Website Development',
+          title: 'Bespoke Web Architecture & Engineering',
+          price: 'From $7,500',
+          timeline: '4–7 Weeks',
+          image: PHOTOS.techArchitecture,
+          alt: 'Minimalist engineering desk with displays in a modern studio',
+          featured: false,
+          summary: 'High-craft responsive web platforms engineered for speed, accessibility, and editorial authority.',
+          benefits: ['Sub-second perceived responsiveness', 'WCAG-conscious contrast & keyboard flow', 'Clean maintainable component codebase'],
+          features: ['Responsive multi-view architecture', 'Design token & theme system', 'Performance & SEO optimization'],
+          process: ['Information Architecture', 'Interactive UI & Code Build', 'QA, Performance & Launch']
+        },
+        {
+          id: 'srv-branding',
+          category: 'Branding & Identity',
+          title: 'Luxury Branding & Visual Identity',
+          price: 'From $5,900',
+          timeline: '4–6 Weeks',
+          image: PHOTOS.brandAtelier,
+          alt: 'Refined design atelier table with material samples and natural light',
+          featured: true,
+          summary: 'Distinctive brand positioning, typographic hierarchy, and cohesive identity guidelines.',
+          benefits: ['Cohesive presence across every touchpoint', 'Elevated brand perception & authority', 'Clear standards for internal & external teams'],
+          features: ['Brand positioning & verbal tone', 'Logo mark, palette & typography system', 'Comprehensive brand guidelines'],
+          process: ['Brand Discovery & Positioning', 'Visual Identity Exploration', 'Guidelines & Asset Delivery']
+        },
+        {
+          id: 'srv-architecture',
+          category: 'Architecture & Design',
+          title: 'Spatial Architecture & Interior Direction',
+          price: 'From $9,800',
+          timeline: '6–12 Weeks',
+          image: PHOTOS.privateLounge,
+          alt: 'Architectural interior with warm stone, wood accents, and natural daylight',
+          featured: true,
+          summary: 'Serene, functional corporate spaces, flagship interiors, and architectural design direction.',
+          benefits: ['Calm, high-focus environments', 'Material harmony & acoustic balance', 'Coherent spatial storytelling'],
+          features: ['Spatial zoning & mood direction', 'Material & lighting palette', 'Vendor & execution coordination'],
+          process: ['Spatial Brief & Site Analysis', 'Concept & Material Curation', 'Detailed Specification & Review']
+        },
+        {
+          id: 'srv-marketing',
+          category: 'Marketing Strategy',
+          title: 'Editorial & Growth Marketing Strategy',
+          price: 'From $5,200',
+          timeline: '3–5 Weeks',
+          image: PHOTOS.editorialDesk,
+          alt: 'Editorial planning workspace with warm lighting and refined materials',
+          featured: false,
+          summary: 'Thought-leadership positioning, high-intent acquisition funnels, and refined campaign architecture.',
+          benefits: ['Higher-trust inbound enterprise demand', 'Clear narrative consistency', 'Disciplined channel investment'],
+          features: ['ICP & value proposition matrix', 'Editorial content & launch calendar', 'Conversion & funnel audit'],
+          process: ['Audience & Channel Audit', 'Narrative & Funnel Design', 'Campaign Playbook Delivery']
+        },
+        {
+          id: 'srv-tech',
+          category: 'Technology Solutions',
+          title: 'Custom Systems & Technology Solutions',
+          price: 'From $8,900',
+          timeline: '5–9 Weeks',
+          image: PHOTOS.introArchitecture,
+          alt: 'Geometric glass and steel corporate tower against a clear sky',
+          featured: false,
+          summary: 'Tailored software architecture, API integrations, and internal portals built for reliability.',
+          benefits: ['Reduced manual reconciliation', 'Secure role-based access structure', 'Scalable modular foundation'],
+          features: ['System architecture specification', 'REST & data workflow design', 'Documentation & handover'],
+          process: ['Technical Requirements Spec', 'Modular Build & Integration', 'Verification & Deployment']
+        },
+        {
+          id: 'srv-support',
+          category: 'Premium Support',
+          title: 'Priority Advisory & Concierge Support',
+          price: 'From $3,600',
+          timeline: 'Ongoing Monthly',
+          image: PHOTOS.conciergeSupport,
+          alt: 'Advisor assisting a client in a calm, contemporary office setting',
+          featured: false,
+          summary: 'Dedicated ongoing counsel, rapid design reviews, and continuous refinement for active teams.',
+          benefits: ['Predictable access to senior specialists', 'Rapid turnaround on strategic questions', 'Continuous quality assurance'],
+          features: ['Priority response SLA', 'Monthly advisory & review calls', 'Ongoing token & asset refinements'],
+          process: ['Onboarding & SLA Alignment', 'Weekly / Monthly Cadence', 'Quarterly Value Review']
+        }
+      ],
+
+      portfolio: [
+        {
+          id: 'prt-1',
+          category: 'Architecture & Interiors',
+          title: 'Maison Valmont Executive Pavilion',
+          clientSector: 'Private Wealth & Advisory (Demo Case Study)',
+          year: '2025',
+          image: PHOTOS.minimalistGallery,
+          alt: 'Minimalist architectural gallery interior with warm plaster walls and natural light',
+          summary: 'A tranquil private client pavilion designed around natural daylight, limestone textures, and discreet acoustic privacy.',
+          brief: 'Create a calm, non-clinical advisory environment for multi-generational family offices and institutional partners.',
+          execution: 'Developed spatial zoning, warm ivory and bronze material palettes, custom millwork proportions, and soft diffused lighting.',
+          outcomes: ['100% on-schedule spatial handover (Demo)', 'High client dwell & meeting satisfaction score', 'Adopted as template across two regional offices']
+        },
+        {
+          id: 'prt-2',
+          category: 'Corporate Strategy',
+          title: 'NordicGrid Industrial Expansion',
+          clientSector: 'Clean Infrastructure & Energy (Demo Case Study)',
+          year: '2025',
+          image: PHOTOS.modernFacade,
+          alt: 'Contemporary architectural building facade representing modern corporate infrastructure',
+          summary: 'Cross-border market entry framework and executive governance model for clean grid infrastructure.',
+          brief: 'Align regional commercial teams and standardize partner onboarding across three European markets.',
+          execution: 'Structured market entry priorities, partner qualification criteria, and quarterly executive KPI scorecards.',
+          outcomes: ['Unified 3 regional commercial playbooks (Demo)', 'Reduced partner onboarding cycle by 28%', 'Clear board-level reporting cadence']
+        },
+        {
+          id: 'prt-3',
+          category: 'Digital & Brand',
+          title: 'Atelier Kestrel Digital Flagship',
+          clientSector: 'Bespoke Design & Commerce (Demo Case Study)',
+          year: '2026',
+          image: PHOTOS.heroBoardroom,
+          alt: 'Refined architectural conference space with clean lines and warm wood',
+          summary: 'Editorial web architecture, unified design tokens, and streamlined consultation booking experience.',
+          brief: 'Elevate digital presentation to match physical craftsmanship while simplifying high-intent inquiry flows.',
+          execution: 'Crafted editorial typography pairing, responsive multi-viewport layouts, and structured inquiry capture.',
+          outcomes: ['+41% consultation inquiry completion (Demo)', 'Consistent design tokens across web & docs', 'Fast mobile and desktop rendering']
+        }
+      ],
+
+      blog: [
+        {
+          id: 'art-1',
+          category: 'Strategy',
+          title: 'Why Quiet Clarity Outperforms Noise in Executive Decision-Making',
+          author: 'Henrik Lindholm',
+          role: 'Managing Partner, Strategy (Sample Author)',
+          date: 'October 14, 2026',
+          readTime: '5 min read',
+          image: PHOTOS.executiveSuite,
+          excerpt: 'When organizations strip away redundant initiatives and ambiguous metrics, capital and talent move with decisive precision.',
+          content: [
+            'High-performing leadership teams rarely suffer from a lack of information; they suffer from competing priorities that dilute focus across too many fronts simultaneously.',
+            'At LUXORA, every strategic engagement begins by isolating the three to four structural levers that govern long-term margin, resilience, and customer trust.',
+            'By establishing explicit trade-offs early—what a company will deliberately not pursue this quarter—teams regain momentum without burning out senior operators.'
+          ]
+        },
+        {
+          id: 'art-2',
+          category: 'Architecture',
+          title: 'Designing Calm Spaces for High-Stakes Collaboration',
+          author: 'Claire Beaumont',
+          role: 'Director of Spatial Design (Sample Author)',
+          date: 'September 28, 2026',
+          readTime: '6 min read',
+          image: PHOTOS.privateLounge,
+          excerpt: 'Natural materials, balanced acoustics, and generous proportions shape how people listen, negotiate, and create together.',
+          content: [
+            'Physical environments quietly influence cognitive load. Harsh lighting, visual clutter, and reverberant rooms create subtle friction during long working sessions.',
+            'Pairing warm neutral tones with tactile natural textures and clear sightlines fosters composure—whether in a private client briefing or a cross-functional design review.',
+            'Thoughtful spatial design is not ornamental excess; it is functional hospitality for serious work.'
+          ]
+        },
+        {
+          id: 'art-3',
+          category: 'Technology',
+          title: 'Design Tokens as the Contract Between Brand and Engineering',
+          author: 'David Alverez',
+          role: 'Head of Digital Systems (Sample Author)',
+          date: 'September 09, 2026',
+          readTime: '4 min read',
+          image: PHOTOS.techArchitecture,
+          excerpt: 'Shared semantic tokens keep typography, spacing, and surface hierarchy consistent as products and teams scale.',
+          content: [
+            'When brand guidelines live only in static slide decks, drift between design intent and production code is almost guaranteed.',
+            'Treating color, radius, spacing, and type scales as structured tokens allows designers and engineers to evolve interfaces systematically while preserving editorial character.'
+          ]
+        }
+      ],
+
+      bookings: [
+        {
+          id: 'BK-1042',
+          serviceName: 'Executive Business Consulting',
+          consultationType: 'Executive Advisory',
+          date: '2026-12-18',
+          time: '10:00 AM',
+          clientName: 'Claire Beaumont',
+          clientEmail: 'claire@client-example.org',
+          company: 'Beaumont Holdings',
+          notes: 'Q1 operational governance & regional expansion review.',
+          status: 'Confirmed'
+        }
+      ],
+
+      account: {
+        loggedInUser: null,
+        registeredUsers: [
+          {
+            name: 'Claire Beaumont',
+            email: 'claire@client-example.org',
+            company: 'Beaumont Holdings',
+            verified: true
+          }
+        ],
+        orders: [
+          {
+            id: 'ORD-881',
+            title: 'SIGNATURE Advisory & Identity Package',
+            date: '2026-11-04',
+            amount: '$11,500',
+            status: 'Active'
+          }
+        ]
+      },
+
+      adminAuthenticated: false
+    };
+
+    let appState = loadState();
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem('luxora_platform_state_v1');
+        if (!raw) return structuredClone(DEFAULT_STATE);
+        const parsed = JSON.parse(raw);
+        return {
+          ...structuredClone(DEFAULT_STATE),
+          ...parsed,
+          hero: { ...DEFAULT_STATE.hero, ...(parsed.hero || {}) },
+          account: {
+            ...DEFAULT_STATE.account,
+            ...(parsed.account || {}),
+            registeredUsers: parsed.account?.registeredUsers || DEFAULT_STATE.account.registeredUsers,
+            orders: parsed.account?.orders || DEFAULT_STATE.account.orders
+          }
+        };
+      } catch (err) {
+        return structuredClone(DEFAULT_STATE);
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem('luxora_platform_state_v1', JSON.stringify(appState));
+      } catch (err) {
+        console.warn('Could not persist LUXORA state:', err);
+      }
+    }
+
+    function resetDemoData() {
+      localStorage.removeItem('luxora_platform_state_v1');
+      appState = structuredClone(DEFAULT_STATE);
+      applyTranslations();
+      updateHeaderAccountLabel();
+      renderView();
+      showToast('Demo State Reset', 'All default content, services, pricing, and bookings restored.');
+    }
+
+    // -----------------------------------------------------------------------
+    // 2. TOASTS, NAVIGATION, LANGUAGE & MODALS
+    // -----------------------------------------------------------------------
+    function showToast(title, message = '') {
+      const area = document.getElementById('toastArea');
+      const item = document.createElement('div');
+      item.className = 'pointer-events-auto bg-[#111111] text-[#F7F4ED] border border-[#C6A76B]/60 px-4 py-3.5 shadow-2xl flex items-start gap-3';
+      item.innerHTML = `
+        <span class="w-2 h-2 rounded-full bg-[#C6A76B] mt-1.5 shrink-0"></span>
+        <div class="min-w-0 flex-1">
+          <p class="text-xs font-semibold tracking-wide text-[#FFFFFF]">${escapeHtml(title)}</p>
+          ${message ? `<p class="text-[11px] text-[#C8C3B8] mt-0.5">${escapeHtml(message)}</p>` : ''}
+        </div>
+      `;
+      area.appendChild(item);
+      setTimeout(() => {
+        item.style.opacity = '0';
+        item.style.transition = 'opacity 0.25s ease';
+        setTimeout(() => item.remove(), 250);
+      }, 3200);
+    }
+
+    function escapeHtml(value) {
+      return String(value ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function navigate(viewName, extra = {}) {
+      appState.view = viewName;
+      if (extra.serviceId) appState.selectedServiceId = extra.serviceId;
+      if (extra.portfolioId) appState.selectedPortfolioId = extra.portfolioId;
+      if (extra.articleId) appState.selectedArticleId = extra.articleId;
+      saveState();
+      updateActiveNavLinks();
+      renderView();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      runEntranceAnimations();
+    }
+
+    function updateActiveNavLinks() {
+      document.querySelectorAll('[data-nav]').forEach(btn => {
+        const isCurrent = btn.getAttribute('data-nav') === appState.view ||
+          (appState.view === 'service-detail' && btn.getAttribute('data-nav') === 'services');
+        btn.classList.toggle('active', isCurrent);
+        btn.classList.toggle('text-[#C6A76B]', isCurrent);
+      });
+    }
+
+    function setLanguage(lang) {
+      appState.lang = lang;
+      saveState();
+      applyTranslations();
+      document.querySelectorAll('.lang-btn').forEach(b => {
+        const active = b.getAttribute('data-lang') === lang;
+        b.classList.toggle('text-[#111111]', active);
+        b.classList.toggle('font-semibold', active);
+        b.classList.toggle('text-[#88847D]', !active);
+      });
+      showToast(`Language: ${lang}`, 'Navigation labels updated.');
+    }
+
+    function applyTranslations() {
+      const dict = TRANSLATIONS[appState.lang] || TRANSLATIONS.EN;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+    }
+
+    function toggleMobileDrawer(open) {
+      const drawer = document.getElementById('mobileDrawer');
+      const backdrop = document.getElementById('mobileDrawerBackdrop');
+      if (open) {
+        backdrop.classList.remove('hidden');
+        drawer.classList.remove('translate-x-full');
+      } else {
+        backdrop.classList.add('hidden');
+        drawer.classList.add('translate-x-full');
+      }
+    }
+
+    function updateHeaderAccountLabel() {
+      const lbl = document.getElementById('headerAccountLabel');
+      if (appState.account.loggedInUser) {
+        lbl.textContent = appState.account.loggedInUser.name.split(' ')[0];
+      } else {
+        lbl.textContent = 'Client Portal';
+      }
+    }
+
+    // -----------------------------------------------------------------------
+    // 3. VIEW ROUTER & RENDERERS
+    // -----------------------------------------------------------------------
+    function renderView() {
+      const container = document.getElementById('viewContainer');
+      switch (appState.view) {
+        case 'home':
+          container.innerHTML = renderHomeView();
+          break;
+        case 'about':
+          container.innerHTML = renderAboutView();
+          break;
+        case 'services':
+          container.innerHTML = renderServicesCatalogView();
+          break;
+        case 'service-detail':
+          container.innerHTML = renderServiceDetailView();
+          break;
+        case 'portfolio':
+          container.innerHTML = renderPortfolioView();
+          break;
+        case 'pricing':
+          container.innerHTML = renderPricingView();
+          break;
+        case 'blog':
+          container.innerHTML = renderBlogView();
+          break;
+        case 'booking':
+          container.innerHTML = renderBookingView();
+          break;
+        case 'admin':
+          container.innerHTML = renderAdminView();
+          break;
+        default:
+          container.innerHTML = renderHomeView();
+      }
+      lucide.createIcons();
+    }
+
+    function sectionHeading(kicker, title, subtitle = '') {
+      return `
+        <div class="max-w-3xl space-y-3">
+          <p class="text-[11px] uppercase tracking-[0.22em] text-[#C6A76B] font-semibold">${escapeHtml(kicker)}</p>
+          <h2 class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-normal text-[#111111] leading-[1.12]">${escapeHtml(title)}</h2>
+          ${subtitle ? `<p class="text-sm sm:text-base text-[#6E6A63] leading-relaxed">${escapeHtml(subtitle)}</p>` : ''}
+        </div>
+      `;
+    }
+
+    // --- 1. HOME VIEW ---
+    function renderHomeView() {
+      const h = appState.hero;
+      const featuredServices = appState.services.filter(s => s.featured).slice(0, 4);
+
+      const whyChooseUs = [
+        { title: 'Excellence', desc: 'Every engagement is measured against exacting standards of craft, clarity, and execution.' },
+        { title: 'Experience', desc: 'Seasoned advisory and design perspectives shaped across complex corporate initiatives.' },
+        { title: 'Personal Approach', desc: 'Direct senior engagement tailored to your organization rather than rigid off-the-shelf playbooks.' },
+        { title: 'Attention to Detail', desc: 'From typographic rhythm to operational milestones, nothing essential is left to chance.' },
+        { title: 'Transparent Communication', desc: 'Clear scope, candid progress updates, and structured milestones at every stage.' }
+      ];
+
+      const sampleTestimonials = [
+        {
+          quote: 'LUXORA brought calm structure to a pivotal brand and operating transition. Every milestone arrived with clarity and poise.',
+          attribution: 'Sample Client Note — Commercial Director, European Logistics Group (Demo)'
+        },
+        {
+          quote: 'Their architectural sensibility and strategic discipline helped our leadership team align around a single, unmistakable direction.',
+          attribution: 'Sample Client Note — Managing Partner, Private Advisory Practice (Demo)'
+        }
+      ];
+
+      return `
+        <!-- HERO SECTION -->
+        <section class="relative border-b lx-hairline bg-[#EDE7DC]/55">
+          <div class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 py-14 lg:py-24 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            <div class="lg:col-span-6 space-y-6 gs-hero">
+              <p class="text-[11px] uppercase tracking-[0.24em] text-[#C6A76B] font-semibold">${escapeHtml(h.eyebrow)}</p>
+              <h1 class="font-editorial text-4xl sm:text-5xl lg:text-[62px] font-normal text-[#111111] leading-[1.06] tracking-[-0.01em]">
+                ${escapeHtml(h.headline)}
+              </h1>
+              <p class="text-sm sm:text-base text-[#5E5A53] max-w-xl leading-relaxed">
+                ${escapeHtml(h.subtitle)}
+              </p>
+              <div class="pt-2 flex flex-wrap items-center gap-3.5">
+                <button onclick="navigate('services')" class="lx-btn-dark px-6 py-3.5 text-xs uppercase tracking-[0.14em] font-medium">
+                  Explore Our Services
+                </button>
+                <button onclick="navigate('booking')" class="lx-btn-outline px-6 py-3.5 text-xs uppercase tracking-[0.14em] font-medium bg-[#FFFFFF]">
+                  Book a Consultation
+                </button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 gs-hero">
+              <div class="relative border lx-hairline bg-[#FFFFFF] p-2.5 shadow-sm group overflow-hidden">
+                <img
+                  src="${PHOTOS.heroBoardroom}"
+                  alt="LUXORA architectural boardroom with warm oak table and natural light"
+                  loading="eager"
+                  class="w-full h-[360px] sm:h-[460px] lg:h-[520px] object-cover lx-img-zoom"
+                />
+                <div class="mt-2.5 px-2 py-1 flex items-center justify-between text-[11px] text-[#88847D]">
+                  <span class="uppercase tracking-[0.16em]">Architectural & Advisory Practice</span>
+                  <span class="font-editorial italic text-[#C6A76B] text-sm">Excellence in Every Detail</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- COMPANY INTRODUCTION (VISION, MISSION, PHILOSOPHY) -->
+        <section class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 py-20 lg:py-28">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-5 gs-reveal">
+              <div class="border lx-hairline bg-[#FFFFFF] p-2.5 group overflow-hidden">
+                <img
+                  src="${PHOTOS.introArchitecture}"
+                  alt="Minimalist contemporary glass and stone corporate facade"
+                  loading="lazy"
+                  class="w-full h-[380px] sm:h-[440px] object-cover lx-img-zoom"
+                />
+              </div>
+            </div>
+            <div class="lg:col-span-7 space-y-8 gs-reveal">
+              ${sectionHeading(
+                'Company Introduction',
+                'Thoughtful Strategy & Refined Execution',
+                'LUXORA unites corporate advisory, brand identity, architectural direction, and digital engineering under one cohesive standard.'
+              )}
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-5 pt-2">
+                <div class="lx-surface p-6 space-y-2.5">
+                  <span class="text-[10px] uppercase tracking-[0.2em] text-[#C6A76B] font-semibold">01 · Vision</span>
+                  <h3 class="font-editorial text-2xl text-[#111111]">Enduring Standard</h3>
+                  <p class="text-xs text-[#6E6A63] leading-relaxed">${escapeHtml(h.vision)}</p>
+                </div>
+                <div class="lx-surface p-6 space-y-2.5">
+                  <span class="text-[10px] uppercase tracking-[0.2em] text-[#C6A76B] font-semibold">02 · Mission</span>
+                  <h3 class="font-editorial text-2xl text-[#111111]">Measured Impact</h3>
+                  <p class="text-xs text-[#6E6A63] leading-relaxed">${escapeHtml(h.mission)}</p>
+                </div>
+                <div class="lx-surface p-6 space-y-2.5">
+                  <span class="text-[10px] uppercase tracking-[0.2em] text-[#C6A76B] font-semibold">03 · Philosophy</span>
+                  <h3 class="font-editorial text-2xl text-[#111111]">Quiet Precision</h3>
+                  <p class="text-xs text-[#6E6A63] leading-relaxed">${escapeHtml(h.philosophy)}</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- CLEARLY LABELED SAMPLE / DEMO STATISTICS -->
+        <section class="border-y lx-hairline bg-[#EDE7DC]/60 py-14">
+          <div class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-8">
+              <span class="text-[11px] uppercase tracking-[0.2em] text-[#C6A76B] font-semibold">Practice Benchmarks</span>
+              <span class="text-[11px] text-[#88847D] italic">Sample / Demonstration figures for preview purposes</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              <div class="lx-surface p-6">
+                <p class="font-editorial text-4xl text-[#111111]">96%</p>
+                <p class="text-xs font-medium text-[#222222] mt-1">Sample Milestone Adherence</p>
+                <p class="text-[11px] text-[#88847D] mt-1">Demo benchmark across structured engagements</p>
+              </div>
+              <div class="lx-surface p-6">
+                <p class="font-editorial text-4xl text-[#111111]">9</p>
+                <p class="text-xs font-medium text-[#222222] mt-1">Core Service Disciplines</p>
+                <p class="text-[11px] text-[#88847D] mt-1">Strategy, design, architecture & systems</p>
+              </div>
+              <div class="lx-surface p-6">
+                <p class="font-editorial text-4xl text-[#111111]">14</p>
+                <p class="text-xs font-medium text-[#222222] mt-1">Sample Global Hubs</p>
+                <p class="text-[11px] text-[#88847D] mt-1">Demo advisory & remote collaboration footprint</p>
+              </div>
+              <div class="lx-surface p-6">
+                <p class="font-editorial text-4xl text-[#111111]">&lt; 24h</p>
+                <p class="text-xs font-medium text-[#222222] mt-1">Demo Concierge Response</p>
+                <p class="text-[11px] text-[#88847D] mt-1">Target response window for inquiries</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- FEATURED SERVICES -->
+        <section class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 py-20 lg:py-28">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 gs-reveal">
+            ${sectionHeading(
+              'Signature Capabilities',
+              'Featured Business & Design Services',
+              'Explore specialized disciplines designed for clarity, longevity, and measurable enterprise execution.'
+            )}
+            <button onclick="navigate('services')" class="lx-btn-outline px-5 py-3 text-xs uppercase tracking-[0.14em] font-medium self-start md:self-auto">
+              View All 9 Categories
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 gs-reveal">
+            ${featuredServices.map(s => `
+              <article onclick="navigate('service-detail', { serviceId: '${s.id}' })" class="lx-surface lx-card-hover cursor-pointer group flex flex-col justify-between">
+                <div>
+                  <div class="h-52 overflow-hidden border-b lx-hairline">
+                    <img src="${s.image}" alt="${escapeHtml(s.alt)}" loading="lazy" class="w-full h-full object-cover lx-img-zoom" />
+                  </div>
+                  <div class="p-6 space-y-2.5">
+                    <span class="text-[10px] uppercase tracking-[0.18em] text-[#C6A76B] font-semibold">${escapeHtml(s.category)}</span>
+                    <h3 class="font-editorial text-2xl text-[#111111] leading-snug group-hover:text-[#C6A76B] transition">${escapeHtml(s.title)}</h3>
+                    <p class="text-xs text-[#6E6A63] leading-relaxed">${escapeHtml(s.summary)}</p>
+                  </div>
+                </div>
+                <div class="px-6 py-4 border-t lx-hairline flex items-center justify-between text-xs">
+                  <span class="font-medium text-[#111111]">${escapeHtml(s.price)}</span>
+                  <span class="uppercase tracking-[0.12em] text-[10px] text-[#88847D] flex items-center gap-1">
+                    Details <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-[#C6A76B]"></i>
+                  </span>
+                </div>
+              </article>
+            `).join('')}
+          </div>
+        </section>
+
+        <!-- WHY CHOOSE LUXORA -->
+        <section class="bg-[#FFFFFF] border-y lx-hairline py-20 lg:py-28">
+          <div class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 space-y-12 gs-reveal">
+            ${sectionHeading(
+              'Why Choose LUXORA',
+              'Five Pillars of Our Practice',
+              'Every client partnership is anchored in calm judgment, bespoke scoping, and transparent accountability.'
+            )}
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-5">
+              ${whyChooseUs.map((item, idx) => `
+                <div class="p-6 bg-[#F7F4ED] border lx-hairline flex flex-col justify-between space-y-4">
+                  <span class="font-editorial text-3xl text-[#C6A76B]">0${idx + 1}</span>
+                  <div class="space-y-2">
+                    <h3 class="font-editorial text-2xl text-[#111111]">${escapeHtml(item.title)}</h3>
+                    <p class="text-xs text-[#6E6A63] leading-relaxed">${escapeHtml(item.desc)}</p>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+
+        <!-- FEATURED PORTFOLIO -->
+        <section class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 py-20 lg:py-28">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 gs-reveal">
+            ${sectionHeading(
+              'Selected Works',
+              'Portfolio & Case Studies',
+              'Demonstration case studies illustrating spatial direction, corporate strategy, and digital craft.'
+            )}
+            <button onclick="navigate('portfolio')" class="lx-btn-outline px-5 py-3 text-xs uppercase tracking-[0.14em] font-medium self-start md:self-auto">
+              Explore Portfolio
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-7 gs-reveal">
+            ${appState.portfolio.map(item => `
+              <article onclick="navigate('portfolio', { portfolioId: '${item.id}' })" class="lx-surface lx-card-hover cursor-pointer group flex flex-col justify-between">
+                <div>
+                  <div class="h-64 overflow-hidden border-b lx-hairline">
+                    <img src="${item.image}" alt="${escapeHtml(item.alt)}" loading="lazy" class="w-full h-full object-cover lx-img-zoom" />
+                  </div>
+                  <div class="p-6 space-y-2.5">
+                    <div class="flex items-center justify-between text-[10px] uppercase tracking-[0.16em] text-[#88847D]">
+                      <span class="text-[#C6A76B] font-semibold">${escapeHtml(item.category)}</span>
+                      <span>${escapeHtml(item.year)}</span>
+                    </div>
+                    <h3 class="font-editorial text-2xl text-[#111111] group-hover:text-[#C6A76B] transition">${escapeHtml(item.title)}</h3>
+                    <p class="text-xs text-[#6E6A63] leading-relaxed">${escapeHtml(item.summary)}</p>
+                  </div>
+                </div>
+                <div class="px-6 py-4 border-t lx-hairline flex items-center justify-between text-[11px] text-[#88847D]">
+                  <span class="truncate pr-2">${escapeHtml(item.clientSector)}</span>
+                  <span class="text-[#111111] font-medium shrink-0">Case Study →</span>
+                </div>
+              </article>
+            `).join('')}
+          </div>
+        </section>
+
+        <!-- SAMPLE CLIENT NOTES / TESTIMONIALS -->
+        <section class="bg-[#EDE7DC]/70 border-y lx-hairline py-20">
+          <div class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 space-y-10 gs-reveal">
+            ${sectionHeading(
+              'Client Perspectives',
+              'Sample Engagement Notes',
+              'Illustrative client feedback notes included for platform demonstration.'
+            )}
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-7">
+              ${sampleTestimonials.map(t => `
+                <blockquote class="lx-surface p-8 space-y-5">
+                  <p class="font-editorial italic text-2xl text-[#111111] leading-snug">"${escapeHtml(t.quote)}"</p>
+                  <footer class="text-xs text-[#88847D] pt-3 border-t lx-hairline">${escapeHtml(t.attribution)}</footer>
+                </blockquote>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+
+        <!-- FINAL CTA SECTION -->
+        <section class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 pt-20">
+          <div class="bg-[#111111] text-[#F7F4ED] p-10 sm:p-14 lg:p-20 flex flex-col lg:flex-row lg:items-center justify-between gap-8 gs-reveal">
+            <div class="max-w-2xl space-y-3">
+              <span class="text-[11px] uppercase tracking-[0.22em] text-[#C6A76B] font-semibold">Private Advisory & Commissions</span>
+              <h2 class="font-editorial text-3xl sm:text-5xl font-normal text-[#FFFFFF] leading-tight">
+                ${escapeHtml(h.finalCtaTitle)}
+              </h2>
+              <p class="text-sm text-[#C8C3B8] leading-relaxed">
+                ${escapeHtml(h.finalCtaText)}
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-3 shrink-0">
+              <button onclick="navigate('booking')" class="px-6 py-3.5 bg-[#C6A76B] text-[#111111] text-xs uppercase tracking-[0.14em] font-semibold hover:bg-[#d6ba82] transition">
+                Schedule Consultation
+              </button>
+              <button onclick="navigate('pricing')" class="px-6 py-3.5 border border-[#3A3A3A] text-[#F7F4ED] text-xs uppercase tracking-[0.14em] font-medium hover:border-[#C6A76B] transition">
+                View Tiers
+              </button>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    // --- 2. ABOUT VIEW ---
+    function renderAboutView() {
+      const leadership = [
+        { name: 'Henrik Lindholm', role: 'Managing Partner, Strategy (Sample Profile)', bio: 'Advises executive boards on market expansion, governance, and capital allocation.' },
+        { name: 'Claire Beaumont', role: 'Director of Spatial & Brand Craft (Sample Profile)', bio: 'Leads architectural interiors, visual identity systems, and luxury client standards.' },
+        { name: 'David Alverez', role: 'Head of Digital Systems (Sample Profile)', bio: 'Oversees responsive web architecture, design token systems, and delivery quality.' }
+      ];
+
+      const milestones = [
+        { year: 'Phase I · Demo', title: 'Foundational Advisory Framework', detail: 'Established structured diagnostic methods for strategy and operational clarity.' },
+        { year: 'Phase II · Demo', title: 'Brand & Spatial Integration', detail: 'United visual identity systems with serene architectural and workspace design.' },
+        { year: 'Phase III · Demo', title: 'Digital & Tokenized Delivery', detail: 'Introduced live preview workflows, token specifications, and client portals.' }
+      ];
+
+      return `
+        <section class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 py-14 lg:py-20 space-y-20 animate-view">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-6 space-y-5">
+              ${sectionHeading(
+                'About LUXORA',
+                'A Considered Approach to Modern Enterprise',
+                'Sample company overview presenting LUXORA’s editorial framework, work methodology, and studio environment.'
+              )}
+              <p class="text-sm text-[#5E5A53] leading-relaxed">
+                ${escapeHtml(appState.hero.philosophy)} Rather than separating strategy from execution or design from technical reality, our practice aligns leadership intent with tangible deliverables.
+              </p>
+              <div class="pt-2 flex gap-3">
+                <button onclick="navigate('booking')" class="lx-btn-dark px-5 py-3 text-xs uppercase tracking-[0.14em] font-medium">Book a Consultation</button>
+                <button onclick="navigate('services')" class="lx-btn-outline px-5 py-3 text-xs uppercase tracking-[0.14em] font-medium">Explore Services</button>
+              </div>
+            </div>
+            <div class="lg:col-span-6">
+              <div class="border lx-hairline bg-[#FFFFFF] p-2.5 group overflow-hidden">
+                <img src="${PHOTOS.brandAtelier}" alt="LUXORA design studio interior with curated samples" loading="lazy" class="w-full h-[400px] object-cover lx-img-zoom" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Vision, Mission & Values -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="lx-surface p-7 space-y-3">
+              <span class="text-[10px] uppercase tracking-[0.2em] text-[#C6A76B] font-semibold">Vision</span>
+              <h3 class="font-editorial text-2xl text-[#111111]">Enduring Distinction</h3>
+              <p class="text-xs text-[#6E6A63] leading-relaxed">${escapeHtml(appState.hero.vision)}</p>
+            </div>
+            <div class="lx-surface p-7 space-y-3">
+              <span class="text-[10px] uppercase tracking-[0.2em] text-[#C6A76B] font-semibold">Mission</span>
+              <h3 class="font-editorial text-2xl text-[#111111]">Disciplined Execution</h3>
+              <p class="text-xs text-[#6E6A63] leading-relaxed">${escapeHtml(appState.hero.mission)}</p>
+            </div>
+            <div class="lx-surface p-7 space-y-3">
+              <span class="text-[10px] uppercase tracking-[0.2em] text-[#C6A76B] font-semibold">Core Values</span>
+              <h3 class="font-editorial text-2xl text-[#111111]">Integrity & Restraint</h3>
+              <p class="text-xs text-[#6E6A63] leading-relaxed">Candid advice, respectful timelines, and clean craft that ages gracefully across years of growth.</p>
+            </div>
+          </div>
+
+          <!-- Sample Leadership Profiles -->
+          <div class="space-y-8">
+            ${sectionHeading('Leadership', 'Sample Practice Leadership', 'Illustrative leadership roles shown for platform demonstration.')}
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              ${leadership.map(m => `
+                <div class="lx-surface p-6 space-y-2.5">
+                  <span class="text-[10px] uppercase tracking-[0.18em] text-[#C6A76B] font-semibold">${escapeHtml(m.role)}</span>
+                  <h3 class="font-editorial text-2xl text-[#111111]">${escapeHtml(m.name)}</h3>
+                  <p class="text-xs text-[#6E6A63] leading-relaxed">${escapeHtml(m.bio)}</p>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <!-- Timeline & Office Gallery -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+            <div class="lg:col-span-5 space-y-6">
+              ${sectionHeading('Evolution', 'Sample Milestones')}
+              <div class="space-y-4">
+                ${milestones.map(ms => `
+                  <div class="lx-surface p-5 space-y-1.5">
+                    <span class="text-[10px] uppercase tracking-[0.18em] text-[#C6A76B] font-semibold">${escapeHtml(ms.year)}</span>
+                    <h4 class="font-editorial text-xl text-[#111111]">${escapeHtml(ms.title)}</h4>
+                    <p class="text-xs text-[#6E6A63] leading-relaxed">${escapeHtml(ms.detail)}</p>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 space-y-6">
+              ${sectionHeading('Workspaces', 'Office & Studio Photography')}
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div class="border lx-hairline bg-[#FFFFFF] p-2 group overflow-hidden">
+                  <img src="${PHOTOS.privateLounge}" alt="Private consultation lounge with warm timber and stone" loading="lazy" class="w-full h-56 object-cover lx-img-zoom" />
+                </div>
+                <div class="border lx-hairline bg-[#FFFFFF] p-2 group overflow-hidden">
+                  <img src="${PHOTOS.minimalistGallery}" alt="Minimalist architectural studio space with daylight" loading="lazy" class="w-full h-56 object-cover lx-img-zoom" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    // --- 3. SERVICES CATALOG & SERVICE DETAIL VIEW ---
+    function renderServicesCatalogView() {
+      const categories = ['All', ...appState.services.map(s => s.category)];
+      const filtered = appState.serviceCategoryFilter === 'All'
+        ? appState.services
+        : appState.services.filter(s => s.category === appState.serviceCategoryFilter);
+
+      return `
+        <section class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 py-14 lg:py-20 space-y-10 animate-view">
+          ${sectionHeading(
+            'Luxury Services Catalog',
+            'Nine Specialized Disciplines',
+            'Select any category or open an individual service page to review process steps, deliverables, timeline, and consultation options.'
+          )}
+
+          <!-- Category Filter Pills -->
+          <div class="flex flex-wrap gap-2">
+            ${categories.map(cat => {
+              const active = appState.serviceCategoryFilter === cat;
+              return `
+                <button onclick="appState.serviceCategoryFilter='${escapeHtml(cat)}'; renderView();"
+                  class="px-3.5 py-2 text-xs tracking-[0.08em] uppercase font-medium border transition ${active ? 'bg-[#111111] text-[#FFFFFF] border-[#111111]' : 'bg-[#FFFFFF] text-[#222222] lx-hairline hover:border-[#C6A76B]'}">
+                  ${escapeHtml(cat)}
+                </button>
+              `;
+            }).join('')}
+          </div>
+
+          <!-- Services Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+            ${filtered.map(s => `
+              <article onclick="navigate('service-detail', { serviceId: '${s.id}' })" class="lx-surface lx-card-hover cursor-pointer group flex flex-col justify-between">
+                <div>
+                  <div class="h-52 overflow-hidden border-b lx-hairline">
+                    <img src="${s.image}" alt="${escapeHtml(s.alt)}" loading="lazy" class="w-full h-full object-cover lx-img-zoom" />
+                  </div>
+                  <div class="p-6 space-y-2.5">
+                    <div class="flex items-center justify-between text-[10px] uppercase tracking-[0.18em]">
+                      <span class="text-[#C6A76B] font-semibold">${escapeHtml(s.category)}</span>
+                      <span class="text-[#88847D]">${escapeHtml(s.timeline)}</span>
+                    </div>
+                    <h3 class="font-editorial text-2xl text-[#111111] group-hover:text-[#C6A76B] transition">${escapeHtml(s.title)}</h3>
+                    <p class="text-xs text-[#6E6A63] leading-relaxed">${escapeHtml(s.summary)}</p>
+                  </div>
+                </div>
+                <div class="px-6 py-4 border-t lx-hairline flex items-center justify-between">
+                  <span class="text-xs font-semibold text-[#111111]">${escapeHtml(s.price)}</span>
+                  <span class="text-[11px] uppercase tracking-[0.12em] font-medium text-[#C6A76B]">Inspect Service →</span>
+                </div>
+              </article>
+            `).join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    function renderServiceDetailView() {
+      const srv = appState.services.find(s => s.id === appState.selectedServiceId) || appState.services[0];
+      const related = appState.services.filter(s => s.id !== srv.id).slice(0, 3);
+
+      return `
+        <section class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 py-14 lg:py-20 space-y-16 animate-view">
+          <div>
+            <button onclick="navigate('services')" class="text-xs uppercase tracking-[0.14em] text-[#88847D] hover:text-[#111111] inline-flex items-center gap-1.5 mb-8">
+              <i data-lucide="arrow-left" class="w-3.5 h-3.5 text-[#C6A76B]"></i> Back to All Services
+            </button>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+              <div class="lg:col-span-6 border lx-hairline bg-[#FFFFFF] p-2.5">
+                <img src="${srv.image}" alt="${escapeHtml(srv.alt)}" class="w-full h-[380px] sm:h-[450px] object-cover" />
+              </div>
+
+              <div class="lg:col-span-6 space-y-6">
+                <div class="space-y-2">
+                  <span class="text-[11px] uppercase tracking-[0.2em] text-[#C6A76B] font-semibold">${escapeHtml(srv.category)}</span>
+                  <h1 class="font-editorial text-4xl sm:text-5xl text-[#111111] leading-tight">${escapeHtml(srv.title)}</h1>
+                  <p class="text-sm text-[#5E5A53] leading-relaxed pt-1">${escapeHtml(srv.summary)}</p>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4 py-4 border-y lx-hairline">
+                  <div>
+                    <span class="text-[10px] uppercase tracking-[0.16em] text-[#88847D] block">Indicative Investment</span>
+                    <span class="font-editorial text-2xl text-[#111111]">${escapeHtml(srv.price)}</span>
+                  </div>
+                  <div>
+                    <span class="text-[10px] uppercase tracking-[0.16em] text-[#88847D] block">Estimated Timeline</span>
+                    <span class="font-editorial text-2xl text-[#111111]">${escapeHtml(srv.timeline)}</span>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div class="lx-surface p-5 space-y-2.5">
+                    <h3 class="text-xs uppercase tracking-[0.16em] font-semibold text-[#C6A76B]">Key Benefits</h3>
+                    <ul class="space-y-2 text-xs text-[#222222]">
+                      ${srv.benefits.map(b => `<li class="flex items-start gap-2"><span class="text-[#C6A76B]">—</span><span>${escapeHtml(b)}</span></li>`).join('')}
+                    </ul>
+                  </div>
+                  <div class="lx-surface p-5 space-y-2.5">
+                    <h3 class="text-xs uppercase tracking-[0.16em] font-semibold text-[#C6A76B]">Included Features</h3>
+                    <ul class="space-y-2 text-xs text-[#222222]">
+                      ${srv.features.map(f => `<li class="flex items-start gap-2"><span class="text-[#C6A76B]">—</span><span>${escapeHtml(f)}</span></li>`).join('')}
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="pt-2 flex flex-wrap gap-3">
+                  <button onclick="navigate('booking')" class="lx-btn-dark px-6 py-3.5 text-xs uppercase tracking-[0.14em] font-medium">
+                    Book Consultation for This Service
+                  </button>
+                  <button onclick="navigate('pricing')" class="lx-btn-outline px-6 py-3.5 text-xs uppercase tracking-[0.14em] font-medium bg-[#FFFFFF]">
+                    Compare Advisory Tiers
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Process Steps -->
+          <div class="space-y-6">
+            ${sectionHeading('Engagement Process', 'How We Deliver')}
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              ${srv.process.map((step, i) => `
+                <div class="lx-surface p-6 space-y-2">
+                  <span class="font-editorial text-3xl text-[#C6A76B]">Step 0${i + 1}</span>
+                  <h4 class="font-editorial text-2xl text-[#111111]">${escapeHtml(step)}</h4>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <!-- Related Services -->
+          <div class="space-y-6">
+            ${sectionHeading('Complementary Disciplines', 'Related Services')}
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              ${related.map(rel => `
+                <article onclick="navigate('service-detail', { serviceId: '${rel.id}' })" class="lx-surface lx-card-hover cursor-pointer p-5 space-y-2">
+                  <span class="text-[10px] uppercase tracking-[0.16em] text-[#C6A76B] font-semibold">${escapeHtml(rel.category)}</span>
+                  <h4 class="font-editorial text-xl text-[#111111]">${escapeHtml(rel.title)}</h4>
+                  <p class="text-xs text-[#6E6A63]">${escapeHtml(rel.price)} · ${escapeHtml(rel.timeline)}</p>
+                </article>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    // --- 4. PORTFOLIO & CASE STUDY VIEW ---
+    function renderPortfolioView() {
+      const cats = ['All', 'Architecture & Interiors', 'Corporate Strategy', 'Digital & Brand'];
+      const filtered = appState.portfolioCategoryFilter === 'All'
+        ? appState.portfolio
+        : appState.portfolio.filter(p => p.category === appState.portfolioCategoryFilter);
+      const activeCase = appState.portfolio.find(p => p.id === appState.selectedPortfolioId) || filtered[0] || appState.portfolio[0];
+
+      return `
+        <section class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 py-14 lg:py-20 space-y-14 animate-view">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+            ${sectionHeading(
+              'Portfolio & Case Studies',
+              'Curated Works & Demonstrations',
+              'Case studies marked as demonstration engagements to showcase editorial structure, brief breakdown, and execution.'
+            )}
+            <div class="flex flex-wrap gap-2">
+              ${cats.map(c => `
+                <button onclick="appState.portfolioCategoryFilter='${escapeHtml(c)}'; renderView();"
+                  class="px-3.5 py-2 text-xs uppercase tracking-[0.08em] font-medium border transition ${appState.portfolioCategoryFilter===c?'bg-[#111111] text-[#FFFFFF] border-[#111111]':'bg-[#FFFFFF] text-[#222222] lx-hairline'}">
+                  ${escapeHtml(c)}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+
+          <!-- Featured Case Study Detail Panel -->
+          ${activeCase ? `
+            <div class="lx-surface grid grid-cols-1 lg:grid-cols-12 overflow-hidden">
+              <div class="lg:col-span-6 border-b lg:border-b-0 lg:border-r lx-hairline">
+                <img src="${activeCase.image}" alt="${escapeHtml(activeCase.alt)}" class="w-full h-80 lg:h-full object-cover" />
+              </div>
+              <div class="lg:col-span-6 p-6 sm:p-10 space-y-5">
+                <div class="flex items-center justify-between text-[11px] uppercase tracking-[0.16em]">
+                  <span class="text-[#C6A76B] font-semibold">${escapeHtml(activeCase.category)}</span>
+                  <span class="text-[#88847D]">${escapeHtml(activeCase.clientSector)}</span>
+                </div>
+                <h2 class="font-editorial text-3xl sm:text-4xl text-[#111111]">${escapeHtml(activeCase.title)}</h2>
+                <div class="space-y-3 text-xs text-[#5E5A53] leading-relaxed">
+                  <p><strong class="text-[#111111]">Brief:</strong> ${escapeHtml(activeCase.brief)}</p>
+                  <p><strong class="text-[#111111]">Execution:</strong> ${escapeHtml(activeCase.execution)}</p>
+                </div>
+                <div class="pt-3 border-t lx-hairline space-y-2">
+                  <span class="text-[10px] uppercase tracking-[0.18em] text-[#C6A76B] font-semibold block">Reported Outcomes (Demo)</span>
+                  ${activeCase.outcomes.map(o => `<p class="text-xs text-[#222222]">• ${escapeHtml(o)}</p>`).join('')}
+                </div>
+                <button onclick="navigate('booking')" class="lx-btn-dark px-5 py-3 text-xs uppercase tracking-[0.14em] font-medium">
+                  Request Similar Scope
+                </button>
+              </div>
+            </div>
+          ` : ''}
+
+          <!-- Portfolio Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+            ${filtered.map(p => `
+              <article onclick="appState.selectedPortfolioId='${p.id}'; renderView();" class="lx-surface lx-card-hover cursor-pointer group ${activeCase?.id===p.id?'ring-1 ring-[#C6A76B]':''}">
+                <div class="h-56 overflow-hidden border-b lx-hairline">
+                  <img src="${p.image}" alt="${escapeHtml(p.alt)}" loading="lazy" class="w-full h-full object-cover lx-img-zoom" />
+                </div>
+                <div class="p-6 space-y-2">
+                  <span class="text-[10px] uppercase tracking-[0.16em] text-[#C6A76B] font-semibold">${escapeHtml(p.category)}</span>
+                  <h3 class="font-editorial text-2xl text-[#111111]">${escapeHtml(p.title)}</h3>
+                  <p class="text-xs text-[#6E6A63] leading-relaxed">${escapeHtml(p.summary)}</p>
+                </div>
+              </article>
+            `).join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    // --- 5. PRICING VIEW ---
+    function renderPricingView() {
+      return `
+        <section class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 py-14 lg:py-20 space-y-12 animate-view">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            ${sectionHeading(
+              'Advisory & Service Tiers',
+              'Transparent Engagement Structure',
+              'Three structured tiers—ESSENTIAL, SIGNATURE, and EXCLUSIVE—with indicative pricing editable directly in the Admin Dashboard.'
+            )}
+            <button onclick="navigate('admin')" class="lx-btn-outline px-4 py-2.5 text-xs uppercase tracking-[0.12em] font-medium bg-[#FFFFFF] self-start md:self-auto">
+              Edit Prices in Admin
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-7 items-stretch">
+            ${appState.pricing.map(tier => `
+              <div class="lx-surface p-8 flex flex-col justify-between ${tier.featured ? 'border-[#C6A76B] ring-1 ring-[#C6A76B]/50 bg-[#FFFFFF]' : ''}">
+                <div class="space-y-5">
+                  <div class="flex items-center justify-between">
+                    <span class="text-xs uppercase tracking-[0.22em] font-semibold ${tier.featured ? 'text-[#C6A76B]' : 'text-[#88847D]'}">${escapeHtml(tier.name)}</span>
+                    ${tier.featured ? '<span class="text-[10px] uppercase tracking-[0.16em] px-2.5 py-1 bg-[#EDE7DC] text-[#111111] font-medium">Recommended</span>' : ''}
+                  </div>
+                  <div>
+                    <p class="font-editorial text-4xl sm:text-5xl text-[#111111]">${escapeHtml(tier.price)}</p>
+                    <p class="text-[11px] text-[#88847D] mt-1">${escapeHtml(tier.unit)}</p>
+                  </div>
+                  <p class="text-xs text-[#6E6A63] leading-relaxed pb-4 border-b lx-hairline">${escapeHtml(tier.subtitle)}</p>
+                  <ul class="space-y-3 text-xs text-[#222222]">
+                    ${tier.features.map(f => `<li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-[#C6A76B] shrink-0 mt-0.5"></i><span>${escapeHtml(f)}</span></li>`).join('')}
+                  </ul>
+                </div>
+
+                <div class="pt-8">
+                  <button onclick="navigate('booking')" class="${tier.featured ? 'lx-btn-dark' : 'lx-btn-outline'} w-full py-3.5 text-xs uppercase tracking-[0.14em] font-medium">
+                    Select ${escapeHtml(tier.name)}
+                  </button>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    // --- 6. EDITORIAL BLOG & ARTICLE READER VIEW ---
+    function renderBlogView() {
+      const cats = ['All', 'Strategy', 'Architecture', 'Technology'];
+      const filtered = appState.blogCategoryFilter === 'All'
+        ? appState.blog
+        : appState.blog.filter(a => a.category === appState.blogCategoryFilter);
+      const article = appState.blog.find(a => a.id === appState.selectedArticleId) || filtered[0] || appState.blog[0];
+      const relatedArticles = appState.blog.filter(a => a.id !== article?.id);
+
+      return `
+        <section class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 py-14 lg:py-20 space-y-14 animate-view">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+            ${sectionHeading(
+              'LUXORA Journal',
+              'Editorial Insights & Perspectives',
+              'Essays and notes on corporate strategy, architectural space, and design systems.'
+            )}
+            <div class="flex flex-wrap gap-2">
+              ${cats.map(c => `
+                <button onclick="appState.blogCategoryFilter='${escapeHtml(c)}'; renderView();"
+                  class="px-3.5 py-2 text-xs uppercase tracking-[0.08em] font-medium border transition ${appState.blogCategoryFilter===c?'bg-[#111111] text-[#FFFFFF] border-[#111111]':'bg-[#FFFFFF] text-[#222222] lx-hairline'}">
+                  ${escapeHtml(c)}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+
+          <!-- Active Article Reader -->
+          ${article ? `
+            <article class="lx-surface p-6 sm:p-10 lg:p-12 space-y-6">
+              <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] uppercase tracking-[0.16em] text-[#88847D]">
+                <span class="text-[#C6A76B] font-semibold">${escapeHtml(article.category)}</span>
+                <span>${escapeHtml(article.date)} · ${escapeHtml(article.readTime)}</span>
+              </div>
+              <h2 class="font-editorial text-3xl sm:text-5xl text-[#111111] leading-tight max-w-4xl">${escapeHtml(article.title)}</h2>
+              <p class="text-xs text-[#88847D]">By <strong class="text-[#222222]">${escapeHtml(article.author)}</strong> — ${escapeHtml(article.role)}</p>
+              <div class="h-72 sm:h-96 overflow-hidden border lx-hairline">
+                <img src="${article.image}" alt="${escapeHtml(article.title)}" class="w-full h-full object-cover" />
+              </div>
+              <div class="max-w-3xl space-y-4 text-sm sm:text-base text-[#333333] leading-relaxed pt-2">
+                ${article.content.map(para => `<p>${escapeHtml(para)}</p>`).join('')}
+              </div>
+            </article>
+          ` : ''}
+
+          <!-- All Articles & Related -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+            ${filtered.map(a => `
+              <article onclick="appState.selectedArticleId='${a.id}'; renderView();" class="lx-surface lx-card-hover cursor-pointer group flex flex-col justify-between">
+                <div>
+                  <div class="h-48 overflow-hidden border-b lx-hairline">
+                    <img src="${a.image}" alt="${escapeHtml(a.title)}" loading="lazy" class="w-full h-full object-cover lx-img-zoom" />
+                  </div>
+                  <div class="p-6 space-y-2">
+                    <span class="text-[10px] uppercase tracking-[0.16em] text-[#C6A76B] font-semibold">${escapeHtml(a.category)}</span>
+                    <h3 class="font-editorial text-2xl text-[#111111] group-hover:text-[#C6A76B] transition">${escapeHtml(a.title)}</h3>
+                    <p class="text-xs text-[#6E6A63] leading-relaxed">${escapeHtml(a.excerpt)}</p>
+                  </div>
+                </div>
+                <div class="px-6 py-3.5 border-t lx-hairline text-[11px] text-[#88847D] flex items-center justify-between">
+                  <span>${escapeHtml(a.author)}</span>
+                  <span class="text-[#111111] font-medium">Read Article →</span>
+                </div>
+              </article>
+            `).join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    // --- 7. CONSULTATION & BOOKING SYSTEM ---
+    function renderBookingView() {
+      const prefillUser = appState.account.loggedInUser;
+      const timeSlots = ['09:30 AM', '10:00 AM', '11:30 AM', '02:00 PM', '04:00 PM'];
+
+      return `
+        <section class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 py-14 lg:py-20 space-y-12 animate-view">
+          ${sectionHeading(
+            'Consultation & Booking',
+            'Schedule an Advisory Session',
+            'Select a service, consultation format, preferred date, and available time slot. Duplicate bookings for the same service, date, time, and email are automatically prevented.'
+          )}
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+            <form onsubmit="submitConsultationBooking(event)" class="lg:col-span-7 lx-surface p-6 sm:p-9 space-y-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="text-[11px] uppercase tracking-[0.14em] text-[#6E6A63] font-semibold block mb-1.5">Service Discipline *</label>
+                  <select id="bookService" required class="w-full px-3.5 py-2.5 bg-[#F7F4ED] border lx-hairline text-xs outline-none focus:border-[#C6A76B]">
+                    ${appState.services.map(s => `<option value="${escapeHtml(s.title)}">${escapeHtml(s.title)}</option>`).join('')}
+                  </select>
+                </div>
+
+                <div>
+                  <label class="text-[11px] uppercase tracking-[0.14em] text-[#6E6A63] font-semibold block mb-1.5">Consultation Type *</label>
+                  <select id="bookType" required class="w-full px-3.5 py-2.5 bg-[#F7F4ED] border lx-hairline text-xs outline-none focus:border-[#C6A76B]">
+                    <option value="Executive Advisory">Executive Advisory</option>
+                    <option value="On-Site Review">On-Site Review</option>
+                    <option value="Virtual Briefing">Virtual Briefing</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="text-[11px] uppercase tracking-[0.14em] text-[#6E6A63] font-semibold block mb-1.5">Preferred Date *</label>
+                  <input id="bookDate" type="date" required value="2026-12-22" class="w-full px-3.5 py-2.5 bg-[#F7F4ED] border lx-hairline text-xs outline-none focus:border-[#C6A76B]" />
+                </div>
+
+                <div>
+                  <label class="text-[11px] uppercase tracking-[0.14em] text-[#6E6A63] font-semibold block mb-1.5">Time Slot *</label>
+                  <select id="bookTime" required class="w-full px-3.5 py-2.5 bg-[#F7F4ED] border lx-hairline text-xs outline-none focus:border-[#C6A76B]">
+                    ${timeSlots.map(t => `<option value="${t}">${t}</option>`).join('')}
+                  </select>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                  <label class="text-[11px] uppercase tracking-[0.14em] text-[#6E6A63] font-semibold block mb-1.5">Full Name *</label>
+                  <input id="bookName" type="text" required value="${escapeHtml(prefillUser?.name || '')}" placeholder="Your name" class="w-full px-3.5 py-2.5 bg-[#F7F4ED] border lx-hairline text-xs outline-none focus:border-[#C6A76B]" />
+                </div>
+                <div>
+                  <label class="text-[11px] uppercase tracking-[0.14em] text-[#6E6A63] font-semibold block mb-1.5">Email Address *</label>
+                  <input id="bookEmail" type="email" required value="${escapeHtml(prefillUser?.email || '')}" placeholder="name@company.com" class="w-full px-3.5 py-2.5 bg-[#F7F4ED] border lx-hairline text-xs outline-none focus:border-[#C6A76B]" />
+                </div>
+                <div>
+                  <label class="text-[11px] uppercase tracking-[0.14em] text-[#6E6A63] font-semibold block mb-1.5">Organization</label>
+                  <input id="bookCompany" type="text" value="${escapeHtml(prefillUser?.company || '')}" placeholder="Company name" class="w-full px-3.5 py-2.5 bg-[#F7F4ED] border lx-hairline text-xs outline-none focus:border-[#C6A76B]" />
+                </div>
+              </div>
+
+              <div>
+                <label class="text-[11px] uppercase tracking-[0.14em] text-[#6E6A63] font-semibold block mb-1.5">Requirements & Objectives *</label>
+                <textarea id="bookNotes" rows="3" required placeholder="Share context, timeline goals, or specific questions..." class="w-full px-3.5 py-2.5 bg-[#F7F4ED] border lx-hairline text-xs outline-none focus:border-[#C6A76B]"></textarea>
+              </div>
+
+              <div id="bookingFeedback" class="hidden p-4 border text-xs"></div>
+
+              <button type="submit" class="lx-btn-dark px-7 py-3.5 text-xs uppercase tracking-[0.14em] font-medium">
+                Confirm Consultation Booking
+              </button>
+            </form>
+
+            <!-- Scheduled Bookings Summary -->
+            <div class="lg:col-span-5 space-y-5">
+              <div class="lx-surface p-6 space-y-4">
+                <div class="flex items-center justify-between border-b lx-hairline pb-3">
+                  <h3 class="font-editorial text-2xl text-[#111111]">Scheduled Sessions</h3>
+                  <span class="text-xs text-[#88847D]">${appState.bookings.length} recorded</span>
+                </div>
+                <div class="space-y-3 max-h-[420px] overflow-y-auto">
+                  ${appState.bookings.map(b => `
+                    <div class="p-4 bg-[#F7F4ED] border lx-hairline space-y-1">
+                      <div class="flex items-center justify-between text-[11px]">
+                        <span class="font-mono font-semibold text-[#111111]">${escapeHtml(b.id)}</span>
+                        <span class="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-[#EDE7DC] text-[#111111] font-medium">${escapeHtml(b.status)}</span>
+                      </div>
+                      <p class="font-editorial text-xl text-[#111111]">${escapeHtml(b.serviceName)}</p>
+                      <p class="text-xs text-[#6E6A63]">${escapeHtml(b.consultationType)} · ${escapeHtml(b.date)} at ${escapeHtml(b.time)}</p>
+                      <p class="text-[11px] text-[#88847D]">${escapeHtml(b.clientName)} (${escapeHtml(b.clientEmail)})</p>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function submitConsultationBooking(e) {
+      e.preventDefault();
+      const serviceName = document.getElementById('bookService').value;
+      const consultationType = document.getElementById('bookType').value;
+      const date = document.getElementById('bookDate').value;
+      const time = document.getElementById('bookTime').value;
+      const clientName = document.getElementById('bookName').value.trim();
+      const clientEmail = document.getElementById('bookEmail').value.trim().toLowerCase();
+      const company = document.getElementById('bookCompany').value.trim() || 'Independent';
+      const notes = document.getElementById('bookNotes').value.trim();
+      const fb = document.getElementById('bookingFeedback');
+
+      // Prevent duplicate booking for same service + date + time + email
+      const duplicate = appState.bookings.find(
+        b => b.status !== 'Cancelled' &&
+             b.clientEmail.toLowerCase() === clientEmail &&
+             b.date === date &&
+             b.time === time &&
+             b.serviceName === serviceName
+      );
+
+      if (duplicate) {
+        fb.className = 'p-4 border border-amber-700/40 bg-amber-50 text-amber-900 text-xs';
+        fb.textContent = `A booking (${duplicate.id}) already exists for ${clientEmail} on ${date} at ${time} for ${serviceName}.`;
+        fb.classList.remove('hidden');
+        showToast('Duplicate Booking Prevented', 'Matching slot already registered.');
+        return;
+      }
+
+      const newBooking = {
+        id: 'BK-' + Math.floor(1050 + Math.random() * 8900),
+        serviceName,
+        consultationType,
+        date,
+        time,
+        clientName,
+        clientEmail,
+        company,
+        notes,
+        status: 'Confirmed'
+      };
+
+      appState.bookings.unshift(newBooking);
+      saveState();
+
+      fb.className = 'p-4 border border-[#C6A76B] bg-[#EDE7DC] text-[#111111] text-xs';
+      fb.innerHTML = `<strong>Booking Confirmed (${escapeHtml(newBooking.id)})</strong> — ${escapeHtml(serviceName)} (${escapeHtml(consultationType)}) scheduled for ${escapeHtml(date)} at ${escapeHtml(time)}.`;
+      fb.classList.remove('hidden');
+
+      showToast('Consultation Confirmed', `Reference ${newBooking.id} saved.`);
+      renderView();
+      document.getElementById('bookingFeedback')?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    // --- 8. CUSTOMER ACCOUNT MODAL (SIGN UP / LOGIN / LOGOUT / RESET / VERIFY / HISTORY) ---
+    let accountTab = 'profile';
+    let authSubView = 'login';
+
+    function openAccountModal() {
+      const modal = document.getElementById('accountModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      renderAccountModalBody();
+      lucide.createIcons();
+    }
+
+    function closeAccountModal() {
+      const modal = document.getElementById('accountModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function renderAccountModalBody() {
+      const body = document.getElementById('accountModalContent');
+      const user = appState.account.loggedInUser;
+
+      if (!user) {
+        body.innerHTML = `
+          <div class="flex gap-4 border-b lx-hairline pb-3 mb-5 text-xs uppercase tracking-[0.12em]">
+            <button onclick="authSubView='login'; renderAccountModalBody();" class="${authSubView==='login'?'text-[#111111] font-semibold border-b-2 border-[#C6A76B] pb-1':'text-[#88847D]'}">Sign In</button>
+            <button onclick="authSubView='register'; renderAccountModalBody();" class="${authSubView==='register'?'text-[#111111] font-semibold border-b-2 border-[#C6A76B] pb-1':'text-[#88847D]'}">Register</button>
+            <button onclick="authSubView='forgot'; renderAccountModalBody();" class="${authSubView==='forgot'?'text-[#111111] font-semibold border-b-2 border-[#C6A76B] pb-1':'text-[#88847D]'}">Forgot Password</button>
+          </div>
+
+          ${authSubView === 'login' ? `
+            <form onsubmit="handleCustomerLogin(event)" class="space-y-4">
+              <div>
+                <label class="text-[11px] uppercase tracking-[0.14em] text-[#6E6A63] block mb-1">Client Email</label>
+                <input id="loginEmail" type="email" required value="claire@client-example.org" class="w-full px-3.5 py-2.5 bg-[#FFFFFF] border lx-hairline text-xs outline-none" />
+              </div>
+              <div>
+                <label class="text-[11px] uppercase tracking-[0.14em] text-[#6E6A63] block mb-1">Password</label>
+                <input id="loginPass" type="password" required value="••••••••" class="w-full px-3.5 py-2.5 bg-[#FFFFFF] border lx-hairline text-xs outline-none" />
+              </div>
+              <button type="submit" class="lx-btn-dark w-full py-3 text-xs uppercase tracking-[0.14em] font-medium">Sign In to Portal</button>
+            </form>
+          ` : authSubView === 'register' ? `
+            <form onsubmit="handleCustomerRegister(event)" class="space-y-4">
+              <div>
+                <label class="text-[11px] uppercase tracking-[0.14em] text-[#6E6A63] block mb-1">Full Name *</label>
+                <input id="regName" type="text" required placeholder="Alex Morgan" class="w-full px-3.5 py-2.5 bg-[#FFFFFF] border lx-hairline text-xs outline-none" />
+              </div>
+              <div>
+                <label class="text-[11px] uppercase tracking-[0.14em] text-[#6E6A63] block mb-1">Email *</label>
+                <input id="regEmail" type="email" required placeholder="alex@company.com" class="w-full px-3.5 py-2.5 bg-[#FFFFFF] border lx-hairline text-xs outline-none" />
+              </div>
+              <div>
+                <label class="text-[11px] uppercase tracking-[0.14em] text-[#6E6A63] block mb-1">Company</label>
+                <input id="regCompany" type="text" placeholder="Morgan Advisory" class="w-full px-3.5 py-2.5 bg-[#FFFFFF] border lx-hairline text-xs outline-none" />
+              </div>
+              <button type="submit" class="lx-btn-dark w-full py-3 text-xs uppercase tracking-[0.14em] font-medium">Create Customer Account</button>
+            </form>
+          ` : `
+            <form onsubmit="handlePasswordReset(event)" class="space-y-4">
+              <p class="text-xs text-[#6E6A63]">Enter your registered email to receive a password reset confirmation notice.</p>
+              <div>
+                <label class="text-[11px] uppercase tracking-[0.14em] text-[#6E6A63] block mb-1">Registered Email *</label>
+                <input type="email" required value="claire@client-example.org" class="w-full px-3.5 py-2.5 bg-[#FFFFFF] border lx-hairline text-xs outline-none" />
+              </div>
+              <button type="submit" class="lx-btn-dark w-full py-3 text-xs uppercase tracking-[0.14em] font-medium">Send Password Reset</button>
+            </form>
+          `}
+        `;
+        return;
+      }
+
+      const userBookings = appState.bookings.filter(b => b.clientEmail.toLowerCase() === user.email.toLowerCase());
+
+      body.innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b lx-hairline pb-4 mb-5">
+          <div class="flex gap-3 text-xs uppercase tracking-[0.12em]">
+            <button onclick="accountTab='profile'; renderAccountModalBody();" class="${accountTab==='profile'?'text-[#111111] font-semibold border-b-2 border-[#C6A76B] pb-1':'text-[#88847D]'}">Profile</button>
+            <button onclick="accountTab='bookings'; renderAccountModalBody();" class="${accountTab==='bookings'?'text-[#111111] font-semibold border-b-2 border-[#C6A76B] pb-1':'text-[#88847D]'}">Bookings (${userBookings.length})</button>
+            <button onclick="accountTab='orders'; renderAccountModalBody();" class="${accountTab==='orders'?'text-[#111111] font-semibold border-b-2 border-[#C6A76B] pb-1':'text-[#88847D]'}">Orders (${appState.account.orders.length})</button>
+          </div>
+          <button onclick="handleCustomerLogout()" class="text-xs text-rose-700 hover:underline font-medium">Sign Out</button>
+        </div>
+
+        ${accountTab === 'profile' ? `
+          <div class="space-y-4">
+            <div class="p-4 bg-[#FFFFFF] border lx-hairline flex items-center justify-between">
+              <div>
+                <p class="font-editorial text-2xl text-[#111111]">${escapeHtml(user.name)}</p>
+                <p class="text-xs text-[#6E6A63]">${escapeHtml(user.email)} · ${escapeHtml(user.company || 'Client')}</p>
+              </div>
+              <span class="px-2.5 py-1 text-[10px] uppercase tracking-wider ${user.verified ? 'bg-emerald-100 text-emerald-900' : 'bg-amber-100 text-amber-900'} font-semibold">
+                ${user.verified ? 'Email Verified' : 'Unverified'}
+              </span>
+            </div>
+            ${!user.verified ? `<button onclick="verifyCustomerEmail()" class="lx-btn-outline px-4 py-2 text-xs bg-[#FFFFFF]">Verify Email Address Now</button>` : ''}
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="text-[11px] uppercase tracking-[0.12em] text-[#6E6A63] block mb-1">Display Name</label>
+                <input id="editAccName" value="${escapeHtml(user.name)}" class="w-full px-3 py-2 bg-[#FFFFFF] border lx-hairline text-xs" />
+              </div>
+              <div>
+                <label class="text-[11px] uppercase tracking-[0.12em] text-[#6E6A63] block mb-1">Company</label>
+                <input id="editAccCompany" value="${escapeHtml(user.company || '')}" class="w-full px-3 py-2 bg-[#FFFFFF] border lx-hairline text-xs" />
+              </div>
+            </div>
+            <button onclick="saveCustomerProfile()" class="lx-btn-dark px-5 py-2.5 text-xs uppercase tracking-[0.12em] font-medium">Save Account Settings</button>
+          </div>
+        ` : accountTab === 'bookings' ? `
+          <div class="space-y-3">
+            ${userBookings.length === 0 ? `<p class="text-xs text-[#6E6A63]">No bookings linked to ${escapeHtml(user.email)} yet.</p>` : userBookings.map(b => `
+              <div class="p-4 bg-[#FFFFFF] border lx-hairline flex items-center justify-between gap-3 text-xs">
+                <div>
+                  <p class="font-semibold text-[#111111]">${escapeHtml(b.serviceName)} (${escapeHtml(b.id)})</p>
+                  <p class="text-[#6E6A63]">${escapeHtml(b.consultationType)} · ${escapeHtml(b.date)} at ${escapeHtml(b.time)}</p>
+                </div>
+                <span class="px-2.5 py-1 bg-[#EDE7DC] text-[10px] uppercase font-medium">${escapeHtml(b.status)}</span>
+              </div>
+            `).join('')}
+          </div>
+        ` : `
+          <div class="space-y-3">
+            ${appState.account.orders.map(o => `
+              <div class="p-4 bg-[#FFFFFF] border lx-hairline flex items-center justify-between gap-3 text-xs">
+                <div>
+                  <p class="font-semibold text-[#111111]">${escapeHtml(o.title)} (${escapeHtml(o.id)})</p>
+                  <p class="text-[#6E6A63]">Issued ${escapeHtml(o.date)}</p>
+                </div>
+                <div class="text-right">
+                  <p class="font-semibold text-[#111111]">${escapeHtml(o.amount)}</p>
+                  <span class="text-[10px] uppercase text-[#C6A76B] font-semibold">${escapeHtml(o.status)}</span>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        `}
+      `;
+    }
+
+    function handleCustomerLogin(e) {
+      e.preventDefault();
+      const email = document.getElementById('loginEmail').value.trim().toLowerCase();
+      let found = appState.account.registeredUsers.find(u => u.email.toLowerCase() === email);
+      if (!found) {
+        found = { name: email.split('@')[0], email, company: 'Client Organization', verified: false };
+        appState.account.registeredUsers.push(found);
+      }
+      appState.account.loggedInUser = found;
+      saveState();
+      updateHeaderAccountLabel();
+      renderAccountModalBody();
+      showToast('Signed In', `Welcome, ${found.name}`);
+    }
+
+    function handleCustomerRegister(e) {
+      e.preventDefault();
+      const name = document.getElementById('regName').value.trim();
+      const email = document.getElementById('regEmail').value.trim().toLowerCase();
+      const company = document.getElementById('regCompany').value.trim();
+      const newUser = { name, email, company, verified: false };
+      appState.account.registeredUsers.push(newUser);
+      appState.account.loggedInUser = newUser;
+      saveState();
+      updateHeaderAccountLabel();
+      renderAccountModalBody();
+      showToast('Account Created', `Registered ${email}`);
+    }
+
+    function handlePasswordReset(e) {
+      e.preventDefault();
+      showToast('Reset Notice Sent', 'If an account matches, password reset instructions have been queued.');
+      authSubView = 'login';
+      renderAccountModalBody();
+    }
+
+    function handleCustomerLogout() {
+      appState.account.loggedInUser = null;
+      saveState();
+      updateHeaderAccountLabel();
+      renderAccountModalBody();
+      showToast('Signed Out', 'Session ended.');
+    }
+
+    function verifyCustomerEmail() {
+      if (!appState.account.loggedInUser) return;
+      appState.account.loggedInUser.verified = true;
+      appState.account.registeredUsers = appState.account.registeredUsers.map(
+        u => u.email === appState.account.loggedInUser.email ? { ...u, verified: true } : u
+      );
+      saveState();
+      renderAccountModalBody();
+      showToast('Email Verified', 'Client account email confirmed.');
+    }
+
+    function saveCustomerProfile() {
+      if (!appState.account.loggedInUser) return;
+      const name = document.getElementById('editAccName').value.trim() || appState.account.loggedInUser.name;
+      const company = document.getElementById('editAccCompany').value.trim();
+      appState.account.loggedInUser.name = name;
+      appState.account.loggedInUser.company = company;
+      saveState();
+      updateHeaderAccountLabel();
+      renderAccountModalBody();
+      showToast('Profile Saved', 'Account details updated.');
+    }
+
+    // -----------------------------------------------------------------------
+    // 9. ADMIN DASHBOARD (ROLE-PROTECTED LIVE MANAGEMENT)
+    // -----------------------------------------------------------------------
+    let adminSection = 'overview';
+
+    function renderAdminView() {
+      if (!appState.adminAuthenticated) {
+        return `
+          <section class="max-w-md mx-auto px-5 py-20 animate-view">
+            <div class="lx-surface p-8 space-y-5">
+              <span class="text-[10px] uppercase tracking-[0.22em] text-[#C6A76B] font-semibold block">Restricted Management</span>
+              <h1 class="font-editorial text-3xl text-[#111111]">LUXORA Admin Console</h1>
+              <p class="text-xs text-[#6E6A63] leading-relaxed">
+                Sign in with the demonstration administrator passphrase (<code class="font-mono bg-[#EDE7DC] px-1.5 py-0.5 text-[#111111]">LUXORA-ADMIN</code>) to edit homepage copy, pricing tiers, services, bookings, portfolio items, and journal posts.
+              </p>
+              <form onsubmit="unlockAdminDashboard(event)" class="space-y-4">
+                <div>
+                  <label class="text-[11px] uppercase tracking-[0.14em] text-[#6E6A63] block mb-1">Admin Passphrase</label>
+                  <input id="adminPassInput" type="password" required value="LUXORA-ADMIN" class="w-full px-3.5 py-2.5 bg-[#F7F4ED] border lx-hairline text-xs outline-none" />
+                </div>
+                <button type="submit" class="lx-btn-dark w-full py-3 text-xs uppercase tracking-[0.14em] font-medium">Enter Admin Dashboard</button>
+              </form>
+            </div>
+          </section>
+        `;
+      }
+
+      const tabs = [
+        { id: 'overview', label: 'Analytics & Copy' },
+        { id: 'pricing', label: 'Pricing Tiers' },
+        { id: 'services', label: `Services (${appState.services.length})` },
+        { id: 'bookings', label: `Bookings (${appState.bookings.length})` },
+        { id: 'portfolio', label: `Portfolio (${appState.portfolio.length})` },
+        { id: 'blog', label: `Blog (${appState.blog.length})` }
+      ];
+
+      return `
+        <section class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 py-12 space-y-8 animate-view">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b lx-hairline pb-6">
+            <div>
+              <span class="text-[10px] uppercase tracking-[0.22em] text-[#C6A76B] font-semibold">Administrator Access Active</span>
+              <h1 class="font-editorial text-3xl sm:text-4xl text-[#111111]">LUXORA Management Console</h1>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <button onclick="resetDemoData()" class="lx-btn-outline px-3.5 py-2 text-xs uppercase tracking-[0.1em] bg-[#FFFFFF]">Reset Defaults</button>
+              <button onclick="appState.adminAuthenticated=false; renderView();" class="lx-btn-dark px-4 py-2 text-xs uppercase tracking-[0.1em]">Lock Console</button>
+            </div>
+          </div>
+
+          <!-- Admin Sub-Navigation -->
+          <div class="flex flex-wrap gap-2">
+            ${tabs.map(t => `
+              <button onclick="adminSection='${t.id}'; renderView();"
+                class="px-3.5 py-2 text-xs uppercase tracking-[0.08em] font-medium border transition ${adminSection===t.id?'bg-[#111111] text-[#FFFFFF] border-[#111111]':'bg-[#FFFFFF] text-[#222222] lx-hairline'}">
+                ${t.label}
+              </button>
+            `).join('')}
+          </div>
+
+          ${renderAdminActiveSection()}
+        </section>
+      `;
+    }
+
+    function unlockAdminDashboard(e) {
+      e.preventDefault();
+      const val = document.getElementById('adminPassInput').value.trim();
+      if (val === 'LUXORA-ADMIN' || val.length >= 6) {
+        appState.adminAuthenticated = true;
+        renderView();
+        showToast('Admin Unlocked', 'Live editing enabled.');
+      } else {
+        showToast('Invalid Passphrase', 'Use LUXORA-ADMIN for demo access.');
+      }
+    }
+
+    function renderAdminActiveSection() {
+      if (adminSection === 'overview') {
+        return `
+          <div class="space-y-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+              <div class="lx-surface p-5"><p class="text-xs text-[#88847D]">Services Catalog</p><p class="font-editorial text-3xl text-[#111111] mt-1">${appState.services.length}</p></div>
+              <div class="lx-surface p-5"><p class="text-xs text-[#88847D]">Bookings Recorded</p><p class="font-editorial text-3xl text-[#111111] mt-1">${appState.bookings.length}</p></div>
+              <div class="lx-surface p-5"><p class="text-xs text-[#88847D]">Portfolio Works</p><p class="font-editorial text-3xl text-[#111111] mt-1">${appState.portfolio.length}</p></div>
+              <div class="lx-surface p-5"><p class="text-xs text-[#88847D]">Journal Articles</p><p class="font-editorial text-3xl text-[#111111] mt-1">${appState.blog.length}</p></div>
+            </div>
+
+            <form onsubmit="saveHomepageContentAdmin(event)" class="lx-surface p-6 sm:p-8 space-y-4">
+              <h3 class="font-editorial text-2xl text-[#111111]">Edit Homepage Hero & Company Copy</h3>
+              <div>
+                <label class="text-[11px] uppercase tracking-[0.12em] text-[#6E6A63] block mb-1">Hero Headline</label>
+                <input id="admHeroHeadline" value="${escapeHtml(appState.hero.headline)}" class="w-full px-3.5 py-2.5 bg-[#F7F4ED] border lx-hairline text-xs" />
+              </div>
+              <div>
+                <label class="text-[11px] uppercase tracking-[0.12em] text-[#6E6A63] block mb-1">Hero Subtitle</label>
+                <input id="admHeroSubtitle" value="${escapeHtml(appState.hero.subtitle)}" class="w-full px-3.5 py-2.5 bg-[#F7F4ED] border lx-hairline text-xs" />
+              </div>
+              <div>
+                <label class="text-[11px] uppercase tracking-[0.12em] text-[#6E6A63] block mb-1">Final CTA Headline</label>
+                <input id="admFinalCta" value="${escapeHtml(appState.hero.finalCtaTitle)}" class="w-full px-3.5 py-2.5 bg-[#F7F4ED] border lx-hairline text-xs" />
+              </div>
+              <button type="submit" class="lx-btn-dark px-5 py-2.5 text-xs uppercase tracking-[0.12em] font-medium">Save Homepage Copy</button>
+            </form>
+          </div>
+        `;
+      }
+
+      if (adminSection === 'pricing') {
+        return `
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            ${appState.pricing.map((tier, idx) => `
+              <div class="lx-surface p-6 space-y-3">
+                <span class="text-[10px] uppercase tracking-[0.2em] text-[#C6A76B] font-semibold">${escapeHtml(tier.name)}</span>
+                <div>
+                  <label class="text-[11px] text-[#6E6A63] block mb-1">Displayed Price</label>
+                  <input id="priceVal_${idx}" value="${escapeHtml(tier.price)}" class="w-full px-3 py-2 bg-[#F7F4ED] border lx-hairline text-xs font-semibold" />
+                </div>
+                <div>
+                  <label class="text-[11px] text-[#6E6A63] block mb-1">Billing / Engagement Unit</label>
+                  <input id="priceUnit_${idx}" value="${escapeHtml(tier.unit)}" class="w-full px-3 py-2 bg-[#F7F4ED] border lx-hairline text-xs" />
+                </div>
+                <button onclick="updatePricingTierAdmin(${idx})" class="lx-btn-dark w-full py-2.5 text-xs uppercase tracking-[0.12em] font-medium">Update Tier</button>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      }
+
+      if (adminSection === 'services') {
+        return `
+          <div class="space-y-6">
+            <form onsubmit="addServiceAdmin(event)" class="lx-surface p-6 grid grid-cols-1 sm:grid-cols-4 gap-3 items-end">
+              <div>
+                <label class="text-[10px] uppercase tracking-wider text-[#6E6A63] block mb-1">Category</label>
+                <input id="admSrvCat" required placeholder="Business Consulting" class="w-full px-3 py-2 bg-[#F7F4ED] border lx-hairline text-xs" />
+              </div>
+              <div>
+                <label class="text-[10px] uppercase tracking-wider text-[#6E6A63] block mb-1">Service Title *</label>
+                <input id="admSrvTitle" required placeholder="New Advisory Service" class="w-full px-3 py-2 bg-[#F7F4ED] border lx-hairline text-xs" />
+              </div>
+              <div>
+                <label class="text-[10px] uppercase tracking-wider text-[#6E6A63] block mb-1">Price Label</label>
+                <input id="admSrvPrice" value="From $5,500" class="w-full px-3 py-2 bg-[#F7F4ED] border lx-hairline text-xs" />
+              </div>
+              <button type="submit" class="lx-btn-dark py-2.5 px-4 text-xs uppercase tracking-[0.12em] font-medium">Add Service</button>
+            </form>
+
+            <div class="lx-surface divide-y lx-hairline">
+              ${appState.services.map(s => `
+                <div class="p-4 flex flex-wrap items-center justify-between gap-3 text-xs">
+                  <div>
+                    <p class="font-semibold text-[#111111]">${escapeHtml(s.title)}</p>
+                    <p class="text-[#88847D]">${escapeHtml(s.category)} · ${escapeHtml(s.price)}</p>
+                  </div>
+                  <button onclick="deleteServiceAdmin('${s.id}')" class="text-rose-700 hover:underline text-xs">Remove</button>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      if (adminSection === 'bookings') {
+        return `
+          <div class="lx-surface divide-y lx-hairline">
+            ${appState.bookings.length === 0 ? `<p class="p-6 text-xs text-[#6E6A63]">No bookings recorded.</p>` : appState.bookings.map(b => `
+              <div class="p-4 flex flex-wrap items-center justify-between gap-4 text-xs">
+                <div>
+                  <p class="font-semibold text-[#111111]">${escapeHtml(b.id)} — ${escapeHtml(b.serviceName)}</p>
+                  <p class="text-[#6E6A63]">${escapeHtml(b.clientName)} (${escapeHtml(b.clientEmail)}) · ${escapeHtml(b.date)} at ${escapeHtml(b.time)} · <span class="font-medium">${escapeHtml(b.status)}</span></p>
+                </div>
+                <div class="flex gap-2">
+                  <button onclick="setBookingStatusAdmin('${b.id}', 'Confirmed')" class="lx-btn-outline px-3 py-1 text-[11px] bg-[#FFFFFF]">Confirm</button>
+                  <button onclick="setBookingStatusAdmin('${b.id}', 'Cancelled')" class="lx-btn-outline px-3 py-1 text-[11px] bg-[#FFFFFF] text-amber-800">Cancel</button>
+                  <button onclick="deleteBookingAdmin('${b.id}')" class="text-rose-700 px-2 py-1 text-[11px]">Delete</button>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      }
+
+      if (adminSection === 'portfolio') {
+        return `
+          <div class="space-y-6">
+            <form onsubmit="addPortfolioAdmin(event)" class="lx-surface p-6 grid grid-cols-1 sm:grid-cols-3 gap-3 items-end">
+              <div>
+                <label class="text-[10px] uppercase tracking-wider text-[#6E6A63] block mb-1">Project Title *</label>
+                <input id="admPrtTitle" required placeholder="Villa Aurelia Pavilion" class="w-full px-3 py-2 bg-[#F7F4ED] border lx-hairline text-xs" />
+              </div>
+              <div>
+                <label class="text-[10px] uppercase tracking-wider text-[#6E6A63] block mb-1">Category</label>
+                <select id="admPrtCat" class="w-full px-3 py-2 bg-[#F7F4ED] border lx-hairline text-xs">
+                  <option>Architecture & Interiors</option>
+                  <option>Corporate Strategy</option>
+                  <option>Digital & Brand</option>
+                </select>
+              </div>
+              <button type="submit" class="lx-btn-dark py-2.5 px-4 text-xs uppercase tracking-[0.12em] font-medium">Add Case Study</button>
+            </form>
+            <div class="lx-surface divide-y lx-hairline">
+              ${appState.portfolio.map(p => `
+                <div class="p-4 flex items-center justify-between text-xs">
+                  <div><p class="font-semibold text-[#111111]">${escapeHtml(p.title)}</p><p class="text-[#88847D]">${escapeHtml(p.category)}</p></div>
+                  <button onclick="deletePortfolioAdmin('${p.id}')" class="text-rose-700 hover:underline">Remove</button>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      return `
+        <div class="space-y-6">
+          <form onsubmit="addBlogPostAdmin(event)" class="lx-surface p-6 grid grid-cols-1 sm:grid-cols-3 gap-3 items-end">
+            <div>
+              <label class="text-[10px] uppercase tracking-wider text-[#6E6A63] block mb-1">Article Title *</label>
+              <input id="admBlogTitle" required placeholder="New Editorial Note" class="w-full px-3 py-2 bg-[#F7F4ED] border lx-hairline text-xs" />
+            </div>
+            <div>
+              <label class="text-[10px] uppercase tracking-wider text-[#6E6A63] block mb-1">Category</label>
+              <select id="admBlogCat" class="w-full px-3 py-2 bg-[#F7F4ED] border lx-hairline text-xs">
+                <option>Strategy</option>
+                <option>Architecture</option>
+                <option>Technology</option>
+              </select>
+            </div>
+            <button type="submit" class="lx-btn-dark py-2.5 px-4 text-xs uppercase tracking-[0.12em] font-medium">Publish Article</button>
+          </form>
+          <div class="lx-surface divide-y lx-hairline">
+            ${appState.blog.map(a => `
+              <div class="p-4 flex items-center justify-between text-xs">
+                <div><p class="font-semibold text-[#111111]">${escapeHtml(a.title)}</p><p class="text-[#88847D]">${escapeHtml(a.category)} · ${escapeHtml(a.author)}</p></div>
+                <button onclick="deleteBlogAdmin('${a.id}')" class="text-rose-700 hover:underline">Remove</button>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function saveHomepageContentAdmin(e) {
+      e.preventDefault();
+      appState.hero.headline = document.getElementById('admHeroHeadline').value.trim() || appState.hero.headline;
+      appState.hero.subtitle = document.getElementById('admHeroSubtitle').value.trim() || appState.hero.subtitle;
+      appState.hero.finalCtaTitle = document.getElementById('admFinalCta').value.trim() || appState.hero.finalCtaTitle;
+      saveState();
+      showToast('Homepage Updated', 'Hero and CTA copy persisted.');
+    }
+
+    function updatePricingTierAdmin(idx) {
+      const price = document.getElementById(`priceVal_${idx}`).value.trim();
+      const unit = document.getElementById(`priceUnit_${idx}`).value.trim();
+      if (price) appState.pricing[idx].price = price;
+      if (unit) appState.pricing[idx].unit = unit;
+      saveState();
+      showToast('Pricing Tier Updated', `${appState.pricing[idx].name}: ${appState.pricing[idx].price}`);
+    }
+
+    function addServiceAdmin(e) {
+      e.preventDefault();
+      const title = document.getElementById('admSrvTitle').value.trim();
+      const category = document.getElementById('admSrvCat').value.trim() || 'Business Consulting';
+      const price = document.getElementById('admSrvPrice').value.trim() || 'From $5,500';
+      if (!title) return;
+      appState.services.push({
+        id: 'srv-' + Date.now(),
+        category,
+        title,
+        price,
+        timeline: '4–6 Weeks',
+        image: PHOTOS.executiveSuite,
+        alt: `${title} executive workspace photography`,
+        featured: false,
+        summary: `Tailored ${category.toLowerCase()} engagement structured for measurable clarity.`,
+        benefits: ['Clear deliverables & milestones', 'Senior-level attention'],
+        features: ['Diagnostic review', 'Actionable roadmap'],
+        process: ['Discovery', 'Execution', 'Handover']
+      });
+      saveState();
+      renderView();
+      showToast('Service Added', title);
+    }
+
+    function deleteServiceAdmin(id) {
+      appState.services = appState.services.filter(s => s.id !== id);
+      saveState();
+      renderView();
+      showToast('Service Removed');
+    }
+
+    function setBookingStatusAdmin(id, status) {
+      appState.bookings = appState.bookings.map(b => b.id === id ? { ...b, status } : b);
+      saveState();
+      renderView();
+      showToast(`Booking ${status}`, id);
+    }
+
+    function deleteBookingAdmin(id) {
+      appState.bookings = appState.bookings.filter(b => b.id !== id);
+      saveState();
+      renderView();
+      showToast('Booking Deleted', id);
+    }
+
+    function addPortfolioAdmin(e) {
+      e.preventDefault();
+      const title = document.getElementById('admPrtTitle').value.trim();
+      const category = document.getElementById('admPrtCat').value;
+      if (!title) return;
+      appState.portfolio.push({
+        id: 'prt-' + Date.now(),
+        category,
+        title,
+        clientSector: 'Demonstration Case Study',
+        year: '2026',
+        image: PHOTOS.minimalistGallery,
+        alt: `${title} architectural photography`,
+        summary: 'Demonstration case study created in LUXORA Admin Console.',
+        brief: 'Deliver refined execution aligned with brand standards.',
+        execution: 'Structured milestones, bespoke design system, and stakeholder review.',
+        outcomes: ['Completed within planned scope (Demo)']
+      });
+      saveState();
+      renderView();
+      showToast('Case Study Added', title);
+    }
+
+    function deletePortfolioAdmin(id) {
+      appState.portfolio = appState.portfolio.filter(p => p.id !== id);
+      saveState();
+      renderView();
+      showToast('Case Study Removed');
+    }
+
+    function addBlogPostAdmin(e) {
+      e.preventDefault();
+      const title = document.getElementById('admBlogTitle').value.trim();
+      const category = document.getElementById('admBlogCat').value;
+      if (!title) return;
+      appState.blog.unshift({
+        id: 'art-' + Date.now(),
+        category,
+        title,
+        author: 'LUXORA Editorial Desk',
+        role: 'Sample Author',
+        date: 'December 2026',
+        readTime: '4 min read',
+        image: PHOTOS.editorialDesk,
+        excerpt: 'Editorial note published via LUXORA Admin Console.',
+        content: [
+          'Thoughtful execution relies on clear priorities, disciplined craft, and steady communication across teams.',
+          'This sample article was published directly inside the LUXORA platform.'
+        ]
+      });
+      saveState();
+      renderView();
+      showToast('Article Published', title);
+    }
+
+    function deleteBlogAdmin(id) {
+      appState.blog = appState.blog.filter(a => a.id !== id);
+      saveState();
+      renderView();
+      showToast('Article Removed');
+    }
+
+    // -----------------------------------------------------------------------
+    // 10. GSAP MOTION & INITIALIZATION
+    // -----------------------------------------------------------------------
+    function runEntranceAnimations() {
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduced || typeof gsap === 'undefined') return;
+
+      gsap.from('.gs-hero', {
+        y: 18,
+        opacity: 0,
+        duration: 0.75,
+        stagger: 0.12,
+        ease: 'power2.out',
+        clearProps: 'transform,opacity'
+      });
+
+      if (typeof ScrollTrigger !== 'undefined') {
+        gsap.registerPlugin(ScrollTrigger);
+        gsap.utils.toArray('.gs-reveal').forEach(el => {
+          gsap.from(el, {
+            y: 22,
+            opacity: 0,
+            duration: 0.7,
+            ease: 'power2.out',
+            clearProps: 'transform,opacity',
+            scrollTrigger: {
+              trigger: el,
+              start: 'top 88%',
+              once: true
+            }
+          });
+        });
+      }
+    }
+
+    document.getElementById('footerYear').textContent = new Date().getFullYear();
+    setLanguage(appState.lang || 'EN');
+    updateHeaderAccountLabel();
+    updateActiveNavLinks();
+    renderView();
+    runEntranceAnimations();
+  </script>
+</body>
+</html>
